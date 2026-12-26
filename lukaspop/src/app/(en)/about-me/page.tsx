@@ -63,6 +63,12 @@ export default function About() {
     },
     {
       year: "2026",
+      title: "UX Fans",
+      description:
+        "I joined UX Fans in Liberec as a full-stack developer. I work on web and mobile apps for clients such as Kalkulátor.cz, Centropol and RehaTab.",
+    },
+    {
+      year: "2026",
       title: "Future",
       description:
         "The future is hard to predict, but if you would like to be part of it, feel free to reach out.",
@@ -99,7 +105,7 @@ export default function About() {
                 <p className="text-xs tracking-wider text-neutral-500 uppercase">Focus</p>
 
                 <p className="mt-2 text-sm leading-relaxed text-neutral-300">
-                  Frontend and web development
+                  Full-stack web and mobile development
                 </p>
               </div>
 
@@ -107,7 +113,7 @@ export default function About() {
                 <p className="text-xs tracking-wider text-neutral-500 uppercase">Outside tech</p>
 
                 <p className="mt-2 text-sm leading-relaxed text-neutral-300">
-                  Fitness, future personal trainer
+                  Fitness, certified personal trainer
                 </p>
               </div>
             </div>

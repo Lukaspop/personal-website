@@ -52,7 +52,7 @@ export default function Home() {
 
             <p className="mt-4 text-neutral-400">
               If you’d like to learn more about me in detail, read more here →
-              <a href="en/about" className="text-primary ml-2 hover:underline">
+              <a href="/about-me" className="text-primary ml-2 hover:underline">
                 More about me
               </a>
             </p>
@@ -97,7 +97,7 @@ export default function Home() {
             <p className="mb-16 max-w-4xl leading-relaxed text-neutral-400">
               This is only a small selection of my work. If you’re interested in more projects and
               details, visit →
-              <a href="/en/projects" className="text-primary ml-2 hover:underline">
+              <a href="/projects" className="text-primary ml-2 hover:underline">
                 all projects
               </a>
             </p>
@@ -110,7 +110,7 @@ export default function Home() {
               align="left"
               year="2026"
               skills={["Figma", "Next.js", "Tailwind", "SEO"]}
-              visitLink="/en"
+              visitLink="/"
               locale="en"
             />
 

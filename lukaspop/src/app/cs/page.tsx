@@ -52,7 +52,7 @@ export default function Home() {
             <p className="mt-4 text-neutral-400">
               Pokud byste se o&nbsp;mně zajímali více do hloubky, přečtěte si více pod tímto odkazem
               →
-              <a href="cs/o-mne" className="text-primary ml-2 hover:underline">
+              <a href="/cs/o-mne" className="text-primary ml-2 hover:underline">
                 Více o mně
               </a>
             </p>

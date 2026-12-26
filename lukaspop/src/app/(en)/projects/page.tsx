@@ -40,7 +40,7 @@ export default function Projects() {
             align="left"
             year="2026"
             skills={["Figma", "Next.js", "Tailwind", "SEO"]}
-            visitLink="/en"
+            visitLink="/"
             locale="en"
             as="h2"
           />

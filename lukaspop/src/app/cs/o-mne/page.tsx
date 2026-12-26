@@ -66,6 +66,12 @@ export default function OMne() {
     },
     {
       year: "2026",
+      title: "UX Fans",
+      description:
+        "Nastoupil jsem do UX Fans v Liberci jako full-stack vývojář. Pracuji na webových a mobilních aplikacích pro klienty jako Kalkulátor.cz, Centropol nebo RehaTab.",
+    },
+    {
+      year: "2026",
       title: "Budoucnost",
       description:
         "Budoucnost moc předurčit nejde, ale pokud chcete být její součástí, neváhejte se mi ozvat.",
@@ -102,7 +108,7 @@ export default function OMne() {
                 <p className="text-xs tracking-wider text-neutral-500 uppercase">Zaměření</p>
 
                 <p className="mt-2 text-sm leading-relaxed text-neutral-300">
-                  Frontend a webový vývoj
+                  Full-stack vývoj webů a mobilních aplikací
                 </p>
               </div>
 
@@ -110,7 +116,7 @@ export default function OMne() {
                 <p className="text-xs tracking-wider text-neutral-500 uppercase">Mimo tech</p>
 
                 <p className="mt-2 text-sm leading-relaxed text-neutral-300">
-                  Fitness, budoucí osobní trenér
+                  Fitness, certifikovaný trenér
                 </p>
               </div>
             </div>
