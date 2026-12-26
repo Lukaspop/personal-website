@@ -81,14 +81,6 @@ export default function Footer({ locale }: { locale: Locale }) {
                 </a>
               </li>
 
-              {locale === "cs" && (
-                <li>
-                  <a href="tel:+420REMOVED" className="text-neutral-400 hover:text-white">
-                    +420 REMOVED
-                  </a>
-                </li>
-              )}
-
               <li>
                 <a
                   href="https://instagram.com/lukasspop"

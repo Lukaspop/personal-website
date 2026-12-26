@@ -1,4 +1,0 @@
-User-agent: *
-
-# Sitemaps
-Sitemap: https://lukaspop.com/sitemap.xml

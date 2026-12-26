@@ -19,6 +19,28 @@ const outfit = Outfit({
   display: "swap",
 });
 
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Lukáš Pop",
+  url: "https://lukaspop.com",
+  image: "https://lukaspop.com/private-images/ImageOfMyself.webp",
+  jobTitle: "Full-stack developer",
+  email: "mailto:hello@lukaspop.com",
+  worksFor: { "@type": "Organization", name: "UX Fans s.r.o.", url: "https://www.uxf.cz" },
+  affiliation: {
+    "@type": "CollegeOrUniversity",
+    name: "Faculty of Informatics and Statistics, Prague University of Economics and Business",
+  },
+  address: { "@type": "PostalAddress", addressLocality: "Liberec", addressCountry: "CZ" },
+  sameAs: [
+    "https://www.linkedin.com/in/lukas-pop/",
+    "https://github.com/Lukaspop",
+    "https://instagram.com/lukasspop",
+  ],
+  knowsAbout: ["React", "Next.js", "TypeScript", "PHP", "Symfony", "GraphQL", "PostgreSQL"],
+};
+
 export default function RootShell({
   locale,
   children,
@@ -29,6 +51,10 @@ export default function RootShell({
   return (
     <html lang={locale} className={`${outfit.variable} ${poppins.variable}`}>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
         <CookieConsentComponent locale={locale} />
 
         <div className="pointer-events-none fixed top-0 right-0 left-0 z-[999]">
