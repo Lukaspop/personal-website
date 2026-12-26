@@ -8,6 +8,7 @@ type TimelineItem = {
   year: string;
   title: string;
   description: string;
+  dashed?: boolean;
 };
 
 type Props = {

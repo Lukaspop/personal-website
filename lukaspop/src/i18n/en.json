@@ -1,0 +1,297 @@
+{
+  "meta": {
+    "siteTitle": "Lukaspop | Websites where aesthetics meet performance",
+    "titleTemplate": "%s | Lukaspop – Web Developer & Designer",
+    "description": "I design and build websites and apps from initial design to final deployment. I also help increase visibility with SEO (Search Engine Optimization).",
+    "ogLocale": "en_US",
+    "ogImageAlt": "Lukas Pop - Web Developer & Designer"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact",
+    "switchLanguage": "switch language",
+    "languageName": "English"
+  },
+  "footer": {
+    "location": "Prague | Liberec",
+    "quickLinks": "Quick links",
+    "legal": "Legal",
+    "cookies": "Cookies",
+    "privacy": "Privacy policy",
+    "reachMe": "Reach me"
+  },
+  "cookieConsent": {
+    "consentModal": {
+      "title": "We use cookies",
+      "description": "This website uses cookies to ensure you get the best experience on our website.",
+      "acceptAllBtn": "Accept all",
+      "acceptNecessaryBtn": "Reject all",
+      "showPreferencesBtn": "Manage Individual preferences"
+    },
+    "preferencesModal": {
+      "title": "Manage your cookie preferences",
+      "acceptAllBtn": "Accept all",
+      "acceptNecessaryBtn": "Reject all",
+      "savePreferencesBtn": "Save Preferences",
+      "closeIconLabel": "Close modal",
+      "sections": [
+        {
+          "title": "Strictly Necessary cookies",
+          "description": "These cookies are essential for the proper functioning of the website and cannot be disabled.",
+          "linkedCategory": "necessary"
+        },
+        {
+          "title": "Performance and Analytics",
+          "description": "These cookies collect information about how you use our website. All of the data is anonymized and cannot be used to identify you.",
+          "linkedCategory": "analytics"
+        },
+        {
+          "title": "More information",
+          "description": "For any queries in relation to my policy on cookies and your choices, please <a href=\"/cookies\">visit the cookie policy page</a>"
+        }
+      ]
+    }
+  },
+  "home": {
+    "meta": {
+      "title": "Lukaspop | Websites where aesthetics meet performance",
+      "description": "I design and build websites and apps from initial design to final deployment. I also help increase visibility with SEO (Search Engine Optimization)."
+    },
+    "hero": "Websites where aesthetics meet performance",
+    "whoTitle": "Who am I?",
+    "whoText": "I almost forgot to introduce myself. My name is Lukáš\u00a0Pop and I focus on building websites and web applications from the initial concept to deployment. I care mainly about performance and sustainability, while trying to wrap this combination in a visually appealing design.",
+    "moreText": "If you’d like to learn more about me in detail, read more here →",
+    "moreLink": "More about me",
+    "servicesTitle": "Services",
+    "services": [
+      {
+        "title": "Custom Presentation Website",
+        "description": "I will guide you through the entire process from the initial design to deployment and create a website that helps present you or your brand."
+      },
+      {
+        "title": "Web Application",
+        "description": "I will create a custom solution that saves you time and improves the user experience on your website."
+      },
+      {
+        "title": "SEO & Online Visibility",
+        "description": "I will improve your search engine rankings, set up Google Analytics, create a Google Business profile and fix issues on your website."
+      }
+    ],
+    "projectsTitle": "Selected Projects",
+    "projectsText": "This is only a small selection of my work. If you’re interested in more projects and details, visit →",
+    "projectsLink": "all projects",
+    "projects": [
+      {
+        "title": "Personal Website",
+        "description": "This project is my latest work and has strong personal value for me. The biggest challenge was the design itself, which I reached only after several iterations and searching for the right direction.",
+        "image": "/private-images/personalWebsiteProject.jpg",
+        "imageAlt": "Screenshot of Lukaspop personal website",
+        "year": "2026",
+        "skills": ["Figma", "Next.js", "Tailwind", "SEO"],
+        "link": "/"
+      },
+      {
+        "title": "Cutouts",
+        "description": "The website for the Irish band Cutouts was created based on their logo, Instagram and a recording of their live performance. From these materials, I created several designs in Figma, which gradually evolved into the final version of the website. The artwork created for the site may also appear on their future merchandise.",
+        "image": "/private-images/cutoutsWebsiteProject.jpg",
+        "imageAlt": "Screenshot of Cutouts band website",
+        "year": "2025",
+        "skills": ["Figma", "WordPress", "MailerLite"],
+        "link": "https://cutouts.ie"
+      },
+      {
+        "title": "Pixel Dread",
+        "description": "In this project I encountered SEO for the first time. It is a website for the mobile application Pixel Dread by Jan S. Kostlán. The backend of the project is very high quality, especially the instance communication system, but visually the website does not match its technical level. That is why I am preparing a redesign and adjusting some SEO elements. The project is also part of my graduation work.",
+        "image": "/private-images/pixeldreadWebsiteProject.jpg",
+        "imageAlt": "Screenshot of Pixel Dread website",
+        "year": "2025",
+        "skills": ["ASP.NET", "REST API", "React", "SQL", "SEO", "Google Analytics"]
+      }
+    ]
+  },
+  "about": {
+    "meta": {
+      "title": "About me",
+      "description": "My name is Lukas Pop, and this page outlines my experiences and significant steps that have brought me to where I am now."
+    },
+    "title": "About me",
+    "intro": "Hi, my name is Lukas and on this page, you can find an overview of my experience, what I do, and what led me to building websites.",
+    "text": "I see websites as a form of modern art that, beyond their visual side, help brands grow and reach new customers.",
+    "focusLabel": "Focus",
+    "focusText": "Full-stack web and mobile development",
+    "outsideLabel": "Outside tech",
+    "outsideText": "Fitness, certified personal trainer",
+    "imageAlt": "Lukas Pop",
+    "experienceTitle": "What I have experience in",
+    "experienceText": "I mainly focus on frontend development, as it’s where I have the most experience, but I’m also open to other technologies.",
+    "techGroups": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "mobile": "Mobile",
+      "tools": "Tools"
+    },
+    "timelineHeading": "My journey",
+    "timelineSubheading": "The path that brought me where I am today.",
+    "timeline": [
+      {
+        "year": "2011",
+        "title": "Art School",
+        "description": "This is probably where it all started. It was my first real encounter with art, and over ten years I had the opportunity to explore different forms of it and gradually develop my creativity."
+      },
+      {
+        "year": "2019",
+        "title": "First technical steps",
+        "description": "I’m not entirely sure what led me to it, but around this time I wrote my first lines of HTML somewhere in an online learning platform."
+      },
+      {
+        "year": "2021",
+        "title": "SPŠSE",
+        "description": "Starting a technical secondary school focused on IT was a key moment for me, when my experimenting with code finally started to take shape."
+      },
+      {
+        "year": "2023",
+        "title": "Dreamind",
+        "description": "My first internship in a company, where I also returned the following year. I helped with developing an application in React."
+      },
+      {
+        "year": "2025",
+        "title": "Graduation",
+        "description": "Finishing secondary school, which taught me much more than I originally expected."
+      },
+      {
+        "year": "2025",
+        "title": "Erasmus+ & Digital Funnel",
+        "description": "After finishing school, I went to Ireland for Erasmus, where I gained valuable experience, mainly in collaboration, and got more into SEO."
+      },
+      {
+        "year": "2025",
+        "title": "University",
+        "description": "Starting university was quite chaotic, but I believe I will gradually move closer to topics that suit me better, as the bachelor’s programme is still quite general."
+      },
+      {
+        "year": "2025",
+        "title": "Freelancing & Digital Funnel",
+        "description": "My collaboration with Digital Funnel continued even after Erasmus. A colleague even referred me to a project for a local band, for which I’m still very grateful. If you’re reading this, thanks, Gene."
+      },
+      {
+        "year": "2026",
+        "title": "UX Fans",
+        "description": "I joined UX Fans in Liberec as a full-stack developer. I work on web and mobile apps for clients such as Kalkulátor.cz, Centropol and RehaTab."
+      },
+      {
+        "year": "2026",
+        "title": "Future",
+        "description": "The future is hard to predict, but if you would like to be part of it, feel free to reach out.",
+        "dashed": true
+      }
+    ]
+  },
+  "projects": {
+    "meta": {
+      "title": "Projects",
+      "description": "These are my published and completed projects, sorted from the most recent. They reflect how my work has evolved over time."
+    },
+    "title": "Projects",
+    "text": "These are my published and completed projects, sorted from the most recent. They reflect how my work has evolved over time.",
+    "items": [
+      {
+        "title": "Personal Website",
+        "description": "A project I worked on over a longer period of time, going through several complete redesigns before reaching its current form. Each version pushed me closer to a result I’m genuinely satisfied with today. The main focus is on performance and SEO.",
+        "image": "/private-images/personalWebsiteProject.jpg",
+        "imageAlt": "Lukaspop personal website",
+        "year": "2026",
+        "skills": ["Figma", "Next.js", "Tailwind", "SEO"],
+        "link": "/"
+      },
+      {
+        "title": "Cutouts",
+        "description": "A project for a small Irish band that was offered to me by a colleague. At the beginning, I only had their logo and a short live performance recording, which made it an interesting challenge. I designed the entire website and background artwork based on the overall vibe and impression. The artwork received such positive feedback that the band is considering turning it into merchandise.",
+        "image": "/private-images/cutoutsWebsiteProject.jpg",
+        "imageAlt": "Cutouts website",
+        "year": "2025",
+        "skills": ["Figma", "WordPress", "MailerLite"],
+        "link": "https://cutouts.ie"
+      },
+      {
+        "title": "Pixel Dread",
+        "description": "This roughly 120-hour project has the cleanest backend and communication structure I’ve built so far. It was also my graduation project, although visually it doesn’t quite match the level of functionality it delivers.",
+        "image": "/private-images/pixeldreadWebsiteProject.jpg",
+        "imageAlt": "Pixel Dread website",
+        "year": "2025",
+        "skills": ["ASP.NET", "React", "SQL", "SEO"]
+      },
+      {
+        "title": "Solar Panel Calculator",
+        "description": "A custom-built calculator created for a client. It builds on a previously successful project, this time developed in collaboration with an international team.",
+        "image": "/private-images/solarpanelcalculatorProject.jpg",
+        "imageAlt": "Solar calculator showcase",
+        "year": "2025",
+        "skills": ["PHP", "WordPress", "Figma"],
+        "link": "https://buckleyelectrical.ie/solar-panel-calculator/"
+      },
+      {
+        "title": "Pension Calculator",
+        "description": "My final project at Digital Funnel during my Erasmus placement. I was responsible for client communication, solution design, as well as implementation and testing.",
+        "image": "/private-images/pensioncalculatorProject.jpg",
+        "imageAlt": "Pension calculator showcase",
+        "year": "2025",
+        "skills": ["PHP", "WordPress", "Figma"],
+        "link": "https://gsbcapital.ie/pensions-and-wealth-management/pension-calculator/"
+      },
+      {
+        "title": "Sheep Monopoly",
+        "description": "The project itself is finished, I just still need to properly document and describe it.",
+        "image": "/private-images/sheepmonopolyProject.jpg",
+        "imageAlt": "Sheep Monopoly project",
+        "year": "2024",
+        "skills": ["React", "Figma"],
+        "link": "https://pslib-cz.github.io/2023-p3a-mpa-react-project-Lukypop"
+      }
+    ]
+  },
+  "cookies": {
+    "meta": {
+      "title": "Cookies",
+      "description": "I design and build websites and apps from initial design to final deployment. I also help increase visibility with SEO (Search Engine Optimization)."
+    },
+    "title": "Cookies",
+    "intro": "This website uses cookies to ensure proper functioning and to improve the user experience. They help us analyze traffic and optimize the website's performance.",
+    "usedTitle": "What Cookies Do We Use?",
+    "essentialTitle": "Essential Cookies",
+    "essentialText": "These ensure basic website functions such as security and navigation (legal basis: legitimate interest).",
+    "analyticalTitle": "Analytical Cookies",
+    "analyticalText": "These help us understand how visitors use the site (Google Analytics, Tag Manager). These cookies are only stored with your consent.",
+    "manageTitle": "How to Manage Cookies?",
+    "manageText": "You can change your cookie settings in your browser or through the cookie bar. You can withdraw your consent at any time.",
+    "toolsTitle": "Tools Used",
+    "toolsText": "This website uses Google Analytics and Google Tag Manager for traffic analysis and user behavior tracking. Data is anonymized and used solely for improving the website.",
+    "moreInfo": "For more information, please refer to the",
+    "moreInfoLink": "Google Privacy Policy",
+    "retentionTitle": "Retention Period",
+    "retentionText": "Cookies are stored for as long as necessary for their function, but no longer than the period specified by third parties (e.g., Google Analytics).",
+    "controllerTitle": "Data Controller",
+    "controllerText": "The data controller is Lukáš Pop. If you have any questions, you can contact me at"
+  },
+  "privacy": {
+    "meta": {
+      "title": "Privacy Policy",
+      "description": "I design and build websites and apps from initial design to final deployment. I also help increase visibility with SEO (Search Engine Optimization)."
+    },
+    "title": "Privacy Policy",
+    "intro": "We respect your privacy and are committed to protecting your personal data. This document explains what information we collect, how we use it, and the options you have for protecting your data.",
+    "collectionTitle": "1. Data Collection",
+    "collectionText": "On this website, we only collect anonymized data used for traffic analysis and improving website performance. This data includes:",
+    "collectionItem": "IP address, device type, browser, and other usage information that helps us improve our services.",
+    "googleTitle": "2. Google Analytics and Google Tag Manager",
+    "googleText": "This website uses Google Analytics and Google Tag Manager for traffic analysis and conversion tracking. Google Analytics collects anonymized data about visitor behavior, which helps us understand how users interact with our site. Google Tag Manager enables us to efficiently manage analytical and marketing tools on our website.",
+    "googleMore": "For more information about how Google Analytics handles your data, please read their",
+    "googleMoreLink": "privacy policy",
+    "rightsTitle": "3. Your Rights",
+    "rightsText": "You have the right to access the information we collect about you, and the right to correct or delete it. If you have any questions about the processing of your data, please contact us at",
+    "cookiesTitle": "4. Cookies Policy Links",
+    "cookiesText": "For more information about the use of cookies and how to manage them, please read our",
+    "cookiesLink": "Cookies Policy"
+  }
+}

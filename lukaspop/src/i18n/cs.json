@@ -1,0 +1,297 @@
+{
+  "meta": {
+    "siteTitle": "Lukaspop | Webové stránky, u kterých se estetika setkává s výkonem",
+    "titleTemplate": "%s | Lukaspop – Web Developer & Designer",
+    "description": "Navrhuji a vytvářím weby i aplikace od samého návrhu po finální nasazení. Také pomáhám se zvýšením viditelnosti pomocí SEO (optimalizace pro vyhledávače).",
+    "ogLocale": "cs_CZ",
+    "ogImageAlt": "Lukáš Pop - Web Developer & Designer"
+  },
+  "nav": {
+    "home": "Domů",
+    "about": "O mně",
+    "projects": "Projekty",
+    "contact": "Kontakt",
+    "switchLanguage": "switch language",
+    "languageName": "Čeština"
+  },
+  "footer": {
+    "location": "Praha | Liberec",
+    "quickLinks": "Rychlé odkazy",
+    "legal": "Právní informace",
+    "cookies": "Cookies",
+    "privacy": "Ochrana osobních údajů",
+    "reachMe": "Kontakt"
+  },
+  "cookieConsent": {
+    "consentModal": {
+      "title": "Používáme cookies",
+      "description": "Tato stránka používá cookies pro zajištění nejlepšího zážitku na webu.",
+      "acceptAllBtn": "Přijmout vše",
+      "acceptNecessaryBtn": "Odmítnout vše",
+      "showPreferencesBtn": "Spravovat individuální preference"
+    },
+    "preferencesModal": {
+      "title": "Spravujte preference cookies",
+      "acceptAllBtn": "Přijmout vše",
+      "acceptNecessaryBtn": "Odmítnout vše",
+      "savePreferencesBtn": "Uložit preference",
+      "closeIconLabel": "Zavřít modal",
+      "sections": [
+        {
+          "title": "Nezbytné cookies",
+          "description": "Tyto cookies jsou nezbytné pro správné fungování webu a nelze je zakázat.",
+          "linkedCategory": "necessary"
+        },
+        {
+          "title": "Výkonnostní a analytické cookies",
+          "description": "Tyto cookies shromažďují informace o tom, jak používáte náš web. Všechna data jsou anonymizována a nelze je použít k identifikaci.",
+          "linkedCategory": "analytics"
+        },
+        {
+          "title": "Více informací",
+          "description": "Pro jakékoli dotazy ohledně mojí politiky cookies a vašich možností, prosím <a href=\"/cs/cookies\">navštivte stránku cookies</a>"
+        }
+      ]
+    }
+  },
+  "home": {
+    "meta": {
+      "title": "Lukaspop | Webové stránky, u kterých se estetika setkává s výkonem",
+      "description": "Navrhuji a vytvářím weby i aplikace od samého návrhu po finální nasazení. Také pomáhám se zvýšením viditelnosti pomocí SEO (optimalizace pro vyhledávače)."
+    },
+    "hero": "Webové stránky, u kterých se estetika setkává s\u00a0výkonem",
+    "whoTitle": "Kdo jsem?",
+    "whoText": "Málem jsem se zapomněl představit. Jmenuji se Lukáš\u00a0Pop a\u00a0věnuji se tvorbě webových stránek i\u00a0aplikací od samého návrhu až po nasazení. Záleží mi hlavně na výkonu a\u00a0udržitelnosti, přičemž se tuto kombinaci snažím zabalit do pro oči příznivého obalu.",
+    "moreText": "Pokud byste se o\u00a0mně zajímali více do hloubky, přečtěte si více pod tímto odkazem →",
+    "moreLink": "Více o mně",
+    "servicesTitle": "Nabízené služby",
+    "services": [
+      {
+        "title": "Prezentační web na míru",
+        "description": "Provedu vás celým procesem od samotného návrhu po nasazení a vytvořím web, který pomůže zviditelnit vás či vaši značku."
+      },
+      {
+        "title": "Webová aplikace",
+        "description": "Vytvořím řešení na míru, které vám ušetří čas a zlepší uživatelský zážitek na vašem webu."
+      },
+      {
+        "title": "SEO & Online viditelnost",
+        "description": "Zlepším vaši pozici ve vyhledávačích, nastavím Google Analytics, vytvořím Google Business a odstraním nedostatky vašeho webu."
+      }
+    ],
+    "projectsTitle": "Výběr z projektů",
+    "projectsText": "Toto je jen malý výběr mé práce. Pokud vás zajímá více projektů a detailů, navštivte →",
+    "projectsLink": "všechny projekty",
+    "projects": [
+      {
+        "title": "Osobní stránka",
+        "description": "Tento projekt je mým nejnovějším dílem a má pro mě velkou osobní hodnotu. Největší výzvou byl samotný návrh stránky, ke kterému jsem se dostal až po několika iteracích a hledání správného směru.",
+        "image": "/private-images/personalWebsiteProject.jpg",
+        "imageAlt": "Screenshot osobní webové stránky Lukaspop",
+        "year": "2026",
+        "skills": ["Figma", "Next.js", "Tailwind", "SEO"],
+        "link": "/cs"
+      },
+      {
+        "title": "Cutouts",
+        "description": "Webová stránka pro irskou kapelu Cutouts vznikla na základě jejich loga, Instagramu a nahrávky živého vystoupení. Z těchto podkladů jsem vytvořil několik návrhů ve Figmě, ze kterých postupně vznikla finální podoba webu. Artwork vytvořený pro stránku by se v budoucnu mohl objevit i na jejich merch.",
+        "image": "/private-images/cutoutsWebsiteProject.jpg",
+        "imageAlt": "Screenshot webové stránky kapely Cutouts",
+        "year": "2025",
+        "skills": ["Figma", "WordPress", "MailerLite"],
+        "link": "https://cutouts.ie"
+      },
+      {
+        "title": "Pixel Dread",
+        "description": "Na tomto projektu jsem se poprvé setkal se SEO. Jde o web k mobilní aplikaci Pixel Dread od Jana S. Kostlána. Backend projektu je velmi kvalitní, zejména systém instancí pro komunikaci, ale vizuální stránka webu podle mě neodpovídá jeho technické úrovni. Proto připravuji redesign webu a úpravu některých SEO prvků. Projekt je také součástí mé maturitní práce.",
+        "image": "/private-images/pixeldreadWebsiteProject.jpg",
+        "imageAlt": "Screenshot webové stránky Pixel Dread",
+        "year": "2025",
+        "skills": ["ASP.NET", "REST API", "React", "SQL", "SEO", "Google Analytics"]
+      }
+    ]
+  },
+  "about": {
+    "meta": {
+      "title": "O mně",
+      "description": "My name is Lukas Pop, and this page outlines my experiences and significant steps that have brought me to where I am now."
+    },
+    "title": "O mně",
+    "intro": "Ahoj, jmenuji se Lukáš a na této stránce najdete přehled mých zkušeností, toho, čemu se věnuji, a co mě přivedlo k tvorbě webů.",
+    "text": "Weby jsou pro mě svým způsobem formou umění, která kromě své vizuální stránky napomáhá značkám růst a oslovovat nové zákazníky.",
+    "focusLabel": "Zaměření",
+    "focusText": "Full-stack vývoj webů a mobilních aplikací",
+    "outsideLabel": "Mimo tech",
+    "outsideText": "Fitness, certifikovaný trenér",
+    "imageAlt": "Lukas Pop",
+    "experienceTitle": "V čem mám zkušenosti",
+    "experienceText": "Nejradši se zabývám frontendovým vývojem, protože v něm mám nejvíce zkušeností, ale nebráním se ani jiným technologiím.",
+    "techGroups": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "mobile": "Mobilní aplikace",
+      "tools": "Nástroje"
+    },
+    "timelineHeading": "Můj příběh",
+    "timelineSubheading": "Cesta, která mě přivedla až tam, kde teď jsem.",
+    "timeline": [
+      {
+        "year": "2011",
+        "title": "ZUŠ",
+        "description": "Základní umělecká škola. Tady to asi všechno začalo, poprvé jsem se zde totiž setkal s uměním. Během deseti let jsem měl možnost vyzkoušet si několik forem umění a vyvíjela se mi zde má kreativita."
+      },
+      {
+        "year": "2019",
+        "title": "První technické zmínky",
+        "description": "Ani nevím, co mě k tomu vedlo, ale každopádně v té době vznikly moje první řádky HTML někde v nějakém online learning programu."
+      },
+      {
+        "year": "2021",
+        "title": "SPŠSE",
+        "description": "Nástup na střední průmyslovou školu informatiky, tohle byl pro mě klíčový bod, kdy moje hraní s kódem dostalo konečně nějakou formu."
+      },
+      {
+        "year": "2023",
+        "title": "Dreamind",
+        "description": "Moje první praxe ve firmě, kde jsem se pak ukázal i následující rok. Pomáhal jsem zde s vývojem aplikace v Reactu."
+      },
+      {
+        "year": "2025",
+        "title": "Maturita",
+        "description": "Dokončení střední školy, která mě naučila mnohem více, než jsem si původně myslel."
+      },
+      {
+        "year": "2025",
+        "title": "Erasmus+ & Digital Funnel",
+        "description": "Po škole jsem hned letěl na Erasmus do Irska, kde jsem nasbíral mnoho zkušeností, hlavně se spoluprací, a víc se dostal k SEO."
+      },
+      {
+        "year": "2025",
+        "title": "Vysoká škola",
+        "description": "Nástup na vysokou školu byl pro mě docela chaotický, ale věřím, že se časem dostanu k tématům, která jsou mi bližší, protože bakalářské studium je zatím velmi obecné."
+      },
+      {
+        "year": "2025",
+        "title": "Freelancing & Digital Funnel",
+        "description": "Spolupráce s Digital Funnelem mi vydržela i po Erasmu, kolega mi dokonce i dohodil zakázku pro místní kapelu, za což mu dodnes moc děkuji. If you’re reading this, thanks, Gene."
+      },
+      {
+        "year": "2026",
+        "title": "UX Fans",
+        "description": "Nastoupil jsem do UX Fans v Liberci jako full-stack vývojář. Pracuji na webových a mobilních aplikacích pro klienty jako Kalkulátor.cz, Centropol nebo RehaTab."
+      },
+      {
+        "year": "2026",
+        "title": "Budoucnost",
+        "description": "Budoucnost moc předurčit nejde, ale pokud chcete být její součástí, neváhejte se mi ozvat.",
+        "dashed": true
+      }
+    ]
+  },
+  "projects": {
+    "meta": {
+      "title": "Projekty",
+      "description": "Zde jsou vypsané mé dokončené projekty, které jsou k dispozici online. Časem zde bude více a více projektů, jasně ukazující, jak se má práce zlepšila."
+    },
+    "title": "Projekty",
+    "text": "Toto jsou mé publikované a dokončené projekty, seřazené od nejnovějších. Ukazují hlavně to, jak se moje práce v průběhu času posunula.",
+    "items": [
+      {
+        "title": "Osobní stránka",
+        "description": "Projekt, který se mě držel delší dobu a prošel několika kompletními redesigny, než dosáhl své finální podoby. Každá verze mě postupně posouvala blíž k výsledku, se kterým jsem dnes spokojený. Důraz je zde kladen na výkon a také na SEO.",
+        "image": "/private-images/personalWebsiteProject.jpg",
+        "imageAlt": "fotka Osobní stránky",
+        "year": "2026",
+        "skills": ["Figma", "Next.js", "Tailwind", "SEO"],
+        "link": "/cs"
+      },
+      {
+        "title": "Cutouts",
+        "description": "Projekt pro menší irskou kapelu, který mi byl nabídnut kolegou. Na začátku jsem měl k dispozici pouze jejich logo a krátký záznam z živého vystoupení, což z projektu udělalo zajímavou výzvu. Celý web i backgroundový artwork jsem proto navrhl na základě celkové atmosféry a dojmu. Artwork měl tak pozitivní ohlas, že z něj kapela do budoucna zvažuje vytvořit merch.",
+        "image": "/private-images/cutoutsWebsiteProject.jpg",
+        "imageAlt": "Cutouts web",
+        "year": "2025",
+        "skills": ["Figma", "WordPress", "MailerLite"],
+        "link": "https://cutouts.ie"
+      },
+      {
+        "title": "Pixel Dread",
+        "description": "Tento projekt představuje CMS (Content Management System), kde je backend řešen velmi profesionálně a s důrazem na rozšiřitelnost. Bohužel je tato kvalitní funkčnost obalena velmi podprůměrným vizuálem. Do budoucna proto plánuji kompletní redesign, aby více než 100 hodin práce mělo i odpovídající, reprezentativní vzhled.",
+        "image": "/private-images/pixeldreadWebsiteProject.jpg",
+        "imageAlt": "Pixel Dread web",
+        "year": "2025",
+        "skills": ["ASP.NET", "React", "SQL", "SEO"]
+      },
+      {
+        "title": "Solar Panel Calculator",
+        "description": "Moje druhá kalkulačka, vytvořená dle požadavků irského klienta. Projekt byl jednodušší, jelikož jsem mohl vycházet z předchozí kalkulačky, u které už jsem měl mnoho věcí dobře podchycených. Tento projekt vznikl také díky pozitivním ohlasům od jiného klienta (Pension Calculator).",
+        "image": "/private-images/solarpanelcalculatorProject.jpg",
+        "imageAlt": "Solar calculator showcase",
+        "year": "2025",
+        "skills": ["PHP", "WordPress", "Figma"],
+        "link": "https://buckleyelectrical.ie/solar-panel-calculator/"
+      },
+      {
+        "title": "Pension Calculator",
+        "description": "Můj poslední projekt ve firmě Digital Funnel během Erasmu. Nejdříve jsem musel pochopit, jak celý výpočet funguje, a následně navrhnout řešení. Poté jsem komunikoval s klientem a prezentoval mu fungování (např. nastavení proměnných ročních úroků, které jsou upravitelné v admin části). Součástí projektu byl také grafický návrh a jeho implementace.",
+        "image": "/private-images/pensioncalculatorProject.jpg",
+        "imageAlt": "Pension calculator showcase",
+        "year": "2025",
+        "skills": ["PHP", "WordPress", "Figma"],
+        "link": "https://gsbcapital.ie/pensions-and-wealth-management/pension-calculator/"
+      },
+      {
+        "title": "Sheep Monopoly",
+        "description": "Toto je můj nejstarší prezentovatelný projekt. Jde o Monopoly, kde se místo měst obchoduje s ovcemi. Graficky je to opět méně povedená hra, ale naučil jsem se na ní hodně práce s Reactem.",
+        "image": "/private-images/sheepmonopolyProject.jpg",
+        "imageAlt": "Sheep Monopoly projekt",
+        "year": "2024",
+        "skills": ["React", "Figma"],
+        "link": "https://pslib-cz.github.io/2023-p3a-mpa-react-project-Lukypop"
+      }
+    ]
+  },
+  "cookies": {
+    "meta": {
+      "title": "Cookies",
+      "description": "Navrhuji a vytvářím weby i aplikace od samého návrhu po finální nasazení. Také pomáhám se zvýšením viditelnosti pomocí SEO (optimalizace pro vyhledávače)."
+    },
+    "title": "Cookies",
+    "intro": "Tento web používá cookies pro zajištění správného fungování a zlepšení uživatelského zážitku. Pomáhají mi analyzovat návštěvnost a optimalizovat výkon stránky.",
+    "usedTitle": "Jaké cookies používám?",
+    "essentialTitle": "Nezbytné cookies",
+    "essentialText": "zajišťují základní funkce webu, jako je bezpečnost a navigace (právní základ: oprávněný zájem).",
+    "analyticalTitle": "Analytické cookies",
+    "analyticalText": "pomáhají mi pochopit, jak návštěvníci používají web (Google Analytics, Tag Manager). Tyto cookies jsou ukládány pouze s vaším souhlasem.",
+    "manageTitle": "Jak cookies spravovat?",
+    "manageText": "Nastavení cookies můžete změnit ve svém prohlížeči nebo prostřednictvím cookie lišty. Svůj souhlas můžete kdykoliv odvolat.",
+    "toolsTitle": "Používané nástroje",
+    "toolsText": "Tento web využívá Google Analytics a Google Tag Manager pro analýzu návštěvnosti a chování uživatelů. Data jsou anonymizovaná a slouží pouze ke zlepšení webu.",
+    "moreInfo": "Více informací najdete v",
+    "moreInfoLink": "zásadách ochrany soukromí Google",
+    "retentionTitle": "Doba uchování",
+    "retentionText": "Cookies jsou ukládány po dobu nezbytnou k jejich funkci, maximálně však po dobu stanovenou třetími stranami (např. Google Analytics).",
+    "controllerTitle": "Správce",
+    "controllerText": "Správcem osobních údajů je Lukáš Pop. V případě dotazů mě můžete kontaktovat na"
+  },
+  "privacy": {
+    "meta": {
+      "title": "Privacy Policy",
+      "description": "Navrhuji a vytvářím weby i aplikace od samého návrhu po finální nasazení. Také pomáhám se zvýšením viditelnosti pomocí SEO (optimalizace pro vyhledávače)."
+    },
+    "title": "Privacy Policy",
+    "intro": "Respektujeme vaše soukromí a zavazujeme se chránit vaše osobní údaje. Tento dokument vysvětluje, jaké informace shromažďujeme, jak je používáme a jaké možnosti máte k dispozici pro ochranu vašich údajů.",
+    "collectionTitle": "1. Shromažďování osobních údajů",
+    "collectionText": "Na tomto webu shromažďujeme pouze anonymní údaje, které používáme pro analýzu návštěvnosti a zlepšení výkonu webu. Tyto údaje zahrnují:",
+    "collectionItem": "IP adresa, typ zařízení, prohlížeč a další informace o používání webu, které nám pomáhají zlepšit naše služby.",
+    "googleTitle": "2. Google Analytics a Google Tag Manager",
+    "googleText": "Tento web používá Google Analytics a Google Tag Manager pro analýzu návštěvnosti a sledování konverzí. Google Analytics shromažďuje anonymizované údaje o chování návštěvníků, které nám pomáhají pochopit, jak uživatelé používají naše stránky. Google Tag Manager nám umožňuje efektivně spravovat analytické a marketingové nástroje na našem webu.",
+    "googleMore": "Pro více informací o tom, jak Google Analytics zpracovává vaše údaje, si prosím přečtěte jejich",
+    "googleMoreLink": "zásady ochrany soukromí",
+    "rightsTitle": "3. Vaše práva",
+    "rightsText": "Máte právo na přístup k informacím, které o vás shromažďujeme, a právo na jejich opravu nebo odstranění. Pokud máte jakékoliv otázky ohledně zpracování vašich údajů, kontaktujte nás na e-mailové adrese",
+    "cookiesTitle": "4. Odkazy na Cookies Policy",
+    "cookiesText": "Pro více informací o použití cookies a jejich správě si prosím přečtěte naši",
+    "cookiesLink": "Cookies Policy"
+  }
+}

@@ -1,28 +1,16 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { getDictionary, pagePath, type Locale } from "@/i18n";
 
-function getLocale(pathname: string) {
-  return pathname.startsWith("/cs") ? "cs" : "en";
-}
+export default function Footer({ locale }: { locale: Locale }) {
+  const { nav, footer: t } = getDictionary(locale);
 
-export default function Footer() {
-  const pathname = usePathname();
-  const locale = getLocale(pathname);
-
-  const links =
-    locale === "cs"
-      ? [
-          { href: "/cs", label: "Domů" },
-          { href: "/cs/o-mne", label: "O mně" },
-          { href: "/cs/projekty", label: "Projekty" },
-        ]
-      : [
-          { href: "/", label: "Home" },
-          { href: "/about-me", label: "About" },
-          { href: "/projects", label: "Projects" },
-        ];
+  const links = [
+    { href: pagePath("home", locale), label: nav.home },
+    { href: pagePath("about", locale), label: nav.about },
+    { href: pagePath("projects", locale), label: nav.projects },
+  ];
 
   return (
     <footer id="footer" className="border-t border-white/10 bg-black">
@@ -30,7 +18,7 @@ export default function Footer() {
         <div className="grid grid-cols-2 gap-10 md:grid-cols-4">
           <div className="space-y-3">
             <Link
-              href={locale === "cs" ? "/cs" : "/"}
+              href={pagePath("home", locale)}
               className="block text-[22px] leading-none text-white"
               style={{
                 fontFamily: "var(--font-poppins), sans-serif",
@@ -42,11 +30,11 @@ export default function Footer() {
             </Link>
 
             <p className="mb-2 text-xs text-neutral-500">Lukáš Pop © {new Date().getFullYear()}</p>
-            <p className="text-xs text-neutral-500">Prague | Liberec</p>
+            <p className="text-xs text-neutral-500">{t.location}</p>
           </div>
 
           <div>
-            <p className="mb-3 text-xs tracking-[0.04em] text-neutral-500 uppercase">Quick links</p>
+            <p className="mb-3 text-xs tracking-[0.04em] text-neutral-500 uppercase">{t.quickLinks}</p>
 
             <ul className="space-y-2 text-sm">
               {links.map((link) => (
@@ -60,31 +48,31 @@ export default function Footer() {
           </div>
 
           <div>
-            <p className="mb-3 text-xs tracking-[0.04em] text-neutral-500 uppercase">Legal</p>
+            <p className="mb-3 text-xs tracking-[0.04em] text-neutral-500 uppercase">{t.legal}</p>
 
             <ul className="space-y-2 text-sm">
               <li>
                 <Link
-                  href={locale === "cs" ? "/cs/cookies" : "/cookies"}
+                  href={pagePath("cookies", locale)}
                   className="text-neutral-400 hover:text-white"
                 >
-                  Cookies
+                  {t.cookies}
                 </Link>
               </li>
 
               <li>
                 <Link
-                  href={locale === "cs" ? "/cs/privacy-policy" : "/privacy-policy"}
+                  href={pagePath("privacy", locale)}
                   className="text-neutral-400 hover:text-white"
                 >
-                  Privacy policy
+                  {t.privacy}
                 </Link>
               </li>
             </ul>
           </div>
 
           <div>
-            <p className="mb-3 text-xs tracking-[0.04em] text-neutral-500 uppercase">Reach me</p>
+            <p className="mb-3 text-xs tracking-[0.04em] text-neutral-500 uppercase">{t.reachMe}</p>
 
             <ul className="space-y-2 text-sm">
               <li>

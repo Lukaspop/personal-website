@@ -3,42 +3,29 @@
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname, useRouter } from "next/navigation";
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { Cross as Hamburger } from "hamburger-react";
 import { toCs, toEn } from "@/lib/routeMap";
+import { getDictionary, pagePath, type Locale } from "@/i18n";
 
 function normalizePath(p: string) {
   if (!p) return "/";
   return p.length > 1 && p.endsWith("/") ? p.slice(0, -1) : p;
 }
 
-function getLocale(pathname: string) {
-  return pathname.startsWith("/cs") ? "cs" : "en";
-}
-
-export default function Navbar() {
+export default function Navbar({ locale }: { locale: Locale }) {
   const pathnameRaw = usePathname();
   const pathname = normalizePath(pathnameRaw);
   const router = useRouter();
 
-  const locale = getLocale(pathname);
+  const t = getDictionary(locale).nav;
   const [open, setOpen] = useState(false);
 
-  const items = useMemo(() => {
-    if (locale === "cs") {
-      return [
-        { href: "/cs", label: "Domů" },
-        { href: "/cs/o-mne", label: "O mně" },
-        { href: "/cs/projekty", label: "Projekty" },
-      ];
-    }
-
-    return [
-      { href: "/", label: "Home" },
-      { href: "/about-me", label: "About" },
-      { href: "/projects", label: "Projects" },
-    ];
-  }, [locale]);
+  const items = [
+    { href: pagePath("home", locale), label: t.home },
+    { href: pagePath("about", locale), label: t.about },
+    { href: pagePath("projects", locale), label: t.projects },
+  ];
 
   const switchLanguage = () => {
     const target = locale === "cs" ? toEn(pathname) : toCs(pathname);
@@ -52,13 +39,11 @@ export default function Navbar() {
     return pathname === href || pathname.startsWith(href + "/");
   };
 
-  const contactLabel = locale === "cs" ? "Kontakt" : "Contact";
-
   return (
     <header className="animate-navbar fixed top-0 left-0 z-[999] w-full border-b border-white/10 bg-black/60 backdrop-blur-xl">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6">
         <Link
-          href={locale === "cs" ? "/cs" : "/"}
+          href={pagePath("home", locale)}
           className="text-white-200 cursor-pointer text-[22px] leading-none tracking-[0.01em]"
           style={{
             fontFamily: "var(--font-poppins), sans-serif",
@@ -86,7 +71,7 @@ export default function Navbar() {
             href="#footer"
             className="flex h-7 items-center justify-center rounded-full border border-white/15 px-3 text-sm text-white/70 transition-all duration-300 hover:border-white/40 hover:text-white"
           >
-            {contactLabel}
+            {t.contact}
           </a>
 
           <button
@@ -99,7 +84,7 @@ export default function Navbar() {
                   ? "/private-images/czech-flag.webp"
                   : "/private-images/english-flag.webp"
               }
-              alt="switch language"
+              alt={t.switchLanguage}
               width={36}
               height={36}
               className="h-full w-full object-cover"
@@ -137,7 +122,7 @@ export default function Navbar() {
             onClick={() => setOpen(false)}
             className="block cursor-pointer text-white/80 hover:text-white"
           >
-            {contactLabel}
+            {t.contact}
           </a>
 
           <button
@@ -153,11 +138,11 @@ export default function Navbar() {
                   ? "/private-images/czech-flag.webp"
                   : "/private-images/english-flag.webp"
               }
-              alt="switch language"
+              alt={t.switchLanguage}
               width={28}
               height={28}
             />
-            <span>{locale === "cs" ? "Čeština" : "English"}</span>
+            <span>{t.languageName}</span>
           </button>
         </div>
       </div>

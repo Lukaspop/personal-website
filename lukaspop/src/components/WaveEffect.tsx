@@ -7,7 +7,7 @@ export default function WaveEffects() {
   const vantaRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
-    let effect: any;
+    let effect: { destroy: () => void } | undefined;
 
     const init = async () => {
       if (!vantaRef.current) return;

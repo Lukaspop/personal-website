@@ -4,22 +4,15 @@ on:
   push:
     branches: [main]
 
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout repo
-        uses: actions/checkout@v4
-
-      - name: Build Docker image
-        uses: docker/build-push-action@v6
-        with:
-          context: ./lukaspop
-          file: ./lukaspop/Dockerfile
-          push: false
-          tags: lukaspop:latest
-
       - name: Deploy to VPS
         uses: appleboy/ssh-action@v1.0.0
         with:
@@ -34,8 +27,8 @@ jobs:
 
             cd lukaspop
 
-            docker compose build --no-cache
+            docker compose build
 
-            docker compose down -v
+            docker compose up -d --force-recreate --renew-anon-volumes
 
-            docker compose up -d
+            docker image prune -f
