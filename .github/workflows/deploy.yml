@@ -21,9 +21,11 @@ jobs:
           key: ${{ secrets.SSH_PRIVATE_KEY }}
           command_timeout: 30m
           script: |
+            set -e
             cd /home/pop/personal-website
             git config --global --add safe.directory /home/pop/personal-website
-            git pull origin main
+            git fetch origin main
+            git reset --hard origin/main
 
             cd lukaspop
 
