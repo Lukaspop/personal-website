@@ -5,8 +5,8 @@
 }
 
 @theme inline {
-  --font-sans: var(--font-outfit), system-ui, sans-serif;
-  --font-display: var(--font-poppins), system-ui, sans-serif;
+  --font-sans: var(--font-outfit-ext), var(--font-outfit), system-ui, sans-serif;
+  --font-display: var(--font-poppins-ext), var(--font-poppins), system-ui, sans-serif;
 }
 
 :root {

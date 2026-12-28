@@ -1,27 +1,13 @@
 import "@/app/styles/globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
-import { Poppins, Outfit } from "next/font/google";
 import JsonLd from "@/components/layout/JsonLd";
 import Secrets from "@/components/secrets/Secrets";
+import { fontVariables } from "@/fonts";
 import { getDictionary } from "@/i18n";
 import { themeScript } from "@/lib/head";
 import { person, website } from "@/lib/schema";
 import type { Locale } from "@/lib/routes";
-
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-poppins",
-  display: "swap",
-});
-
-const outfit = Outfit({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-outfit",
-  display: "swap",
-});
 
 export default function RootShell({
   locale,
@@ -35,7 +21,7 @@ export default function RootShell({
   return (
     <html
       lang={locale}
-      className={`${outfit.variable} ${poppins.variable}`}
+      className={fontVariables}
       data-scroll-behavior="smooth"
       suppressHydrationWarning
     >

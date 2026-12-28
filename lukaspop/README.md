@@ -14,6 +14,7 @@ npm run build
 - `src/views` – pages, shared by both languages
 - `src/components` – parts of the pages by area: `layout` (on every page), `home`, `about`, `projects`, `secrets`
 - `src/lib/site.ts` – light, accent color and other things the visitor can play with
+- `src/fonts` – Outfit and Poppins, saved here so the build does not download them
 - `src/proxy.ts` – keeps the language the visitor picked
 
 Imports go one way: `app` → `views` → `components` → `i18n` and `lib`. `lib` holds no texts and no components. Client components (`"use client"`) get their texts as props, so both dictionaries stay on the server.
