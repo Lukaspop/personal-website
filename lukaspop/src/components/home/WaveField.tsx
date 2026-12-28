@@ -153,7 +153,8 @@ export default function WaveField() {
       };
 
       const onMove = (e: PointerEvent) => {
-        if (!locate(e)) return;
+        // A finger on the hero is scrolling, only a tap makes a wave
+        if (e.pointerType === "touch" || !locate(e)) return;
         target.x = hit.x;
         target.z = hit.z;
         target.active = true;

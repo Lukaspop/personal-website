@@ -14,7 +14,8 @@ export default function HomeView({ locale }: { locale: Locale }) {
 
   return (
     <>
-      <section className="relative flex min-h-dvh items-center justify-center overflow-hidden">
+      {/* svh: with dvh the hero grows while scrolling, as the browser bar on a phone hides */}
+      <section className="relative flex min-h-svh items-center justify-center overflow-hidden">
         <WaveField />
         <div className="pointer-events-none absolute inset-0 bg-linear-to-b from-transparent via-transparent via-65% to-(--bg)" />
         <div className="relative px-6 text-center">

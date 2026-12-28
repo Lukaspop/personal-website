@@ -85,6 +85,8 @@ export default function Navbar({ locale, t }: { locale: Locale; t: Dictionary["n
 
   const openMenu = () => {
     menuRef.current?.showModal();
+    // Otherwise the browser picks the first link, which is the logo
+    menuRef.current?.focus();
     setOpen(true);
   };
   const closeMenu = () => menuRef.current?.close();
@@ -175,9 +177,10 @@ export default function Navbar({ locale, t }: { locale: Locale; t: Dictionary["n
       <dialog
         ref={menuRef}
         id="mobile-menu"
+        tabIndex={-1}
         aria-label={t.menu}
         onClose={() => setOpen(false)}
-        className="h-dvh max-h-none w-full max-w-none flex-col overflow-y-auto overscroll-contain bg-(--bg) text-white open:flex"
+        className="h-dvh max-h-none w-full max-w-none flex-col overflow-y-auto overscroll-contain bg-(--bg) text-white outline-none open:flex"
       >
         <div className={`${bar} w-full shrink-0`}>
           {logo}
