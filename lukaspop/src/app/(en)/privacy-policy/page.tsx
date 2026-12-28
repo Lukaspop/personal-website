@@ -1,8 +1,9 @@
-import PrivacyView from "@/views/PrivacyView";
+import { getDictionary } from "@/i18n";
 import { pageMetadata } from "@/i18n/metadata";
+import LegalView from "@/views/LegalView";
 
 export const metadata = pageMetadata("en", "privacy");
 
 export default function Page() {
-  return <PrivacyView locale="en" />;
+  return <LegalView locale="en" t={getDictionary("en").privacy} />;
 }

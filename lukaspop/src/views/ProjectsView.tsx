@@ -1,37 +1,40 @@
-import PageWrapper from "@/components/PageWrapper";
-import ProjectCard from "@/components/ProjectCard";
-import { getDictionary, type Locale } from "@/i18n";
+import ContactSection from "@/components/layout/ContactSection";
+import ProjectCarousel from "@/components/projects/ProjectCarousel";
+import ProjectLinks from "@/components/projects/ProjectLinks";
+import ProjectMedia from "@/components/projects/ProjectMedia";
+import { getDictionary } from "@/i18n";
+import { projectImage } from "@/i18n/projects";
+import type { Locale } from "@/lib/routes";
+import { nbsp } from "@/lib/typography";
 
 export default function ProjectsView({ locale }: { locale: Locale }) {
   const t = getDictionary(locale).projects;
 
-  return (
-    <PageWrapper>
-      <section className="mx-auto max-w-7xl pt-24 pb-16">
-        <div className="max-w-2xl space-y-6">
-          <h1 className="text-4xl font-bold text-white md:text-5xl">{t.title}</h1>
-
-          <p className="text-lg text-neutral-400">{t.text}</p>
+  const items = t.items.map((project) => ({
+    slug: project.slug,
+    title: project.title,
+    image: projectImage(project),
+    media: <ProjectMedia project={project} locale={locale} sizes="(min-width: 768px) 60vw, 86vw" />,
+    text: (
+      <>
+        <div className="flex flex-wrap items-baseline justify-between gap-x-8">
+          <h2 className="text-2xl md:text-4xl">{project.title}</h2>
+          <ProjectLinks project={project} locale={locale} />
         </div>
-      </section>
+        <p className="mt-3 max-w-3xl text-neutral-300">{nbsp(project.description)}</p>
+        <p className="mt-2 text-neutral-400">
+          {project.year}, {project.skills.join(", ")}
+        </p>
+      </>
+    ),
+  }));
 
-      <section className="max-w-7xl">
-        {t.items.map((project, i) => (
-          <ProjectCard
-            key={project.title}
-            title={project.title}
-            description={project.description}
-            imagePath={project.image}
-            imageAlt={project.imageAlt}
-            align={i % 2 === 0 ? "left" : "right"}
-            year={project.year}
-            skills={project.skills}
-            visitLink={project.link}
-            locale={locale}
-            as="h2"
-          />
-        ))}
-      </section>
-    </PageWrapper>
+  return (
+    <div className="pt-28 pb-16 md:pb-24">
+      <ProjectCarousel heading={t.title} items={items} />
+      <div className="mx-auto max-w-7xl px-6">
+        <ContactSection locale={locale} />
+      </div>
+    </div>
   );
 }

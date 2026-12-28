@@ -1,8 +1,9 @@
-import CookiesView from "@/views/CookiesView";
+import { getDictionary } from "@/i18n";
 import { pageMetadata } from "@/i18n/metadata";
+import LegalView from "@/views/LegalView";
 
 export const metadata = pageMetadata("en", "cookies");
 
 export default function Page() {
-  return <CookiesView locale="en" />;
+  return <LegalView locale="en" t={getDictionary("en").cookies} />;
 }

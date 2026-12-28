@@ -1,28 +1,11 @@
-import en from "./en.json";
+import type { Locale } from "@/lib/routes";
 import cs from "./cs.json";
-import { toCs } from "@/lib/routeMap";
+import en from "./en.json";
 
-export type Locale = "en" | "cs";
 export type Dictionary = typeof en;
+export type Project = Dictionary["projects"]["items"][number];
 
 const dictionaries: Record<Locale, Dictionary> = { en, cs };
 
-export function getDictionary(locale: Locale): Dictionary {
-  return dictionaries[locale];
-}
-
-export const SITE_URL = "https://lukaspop.com";
-
-const enPaths = {
-  home: "/",
-  about: "/about-me",
-  projects: "/projects",
-  cookies: "/cookies",
-  privacy: "/privacy-policy",
-} as const;
-
-export type PageKey = keyof typeof enPaths;
-
-export function pagePath(page: PageKey, locale: Locale): string {
-  return locale === "cs" ? toCs(enPaths[page]) : enPaths[page];
-}
+/** Server only. Client components get the texts they need as props. */
+export const getDictionary = (locale: Locale): Dictionary => dictionaries[locale];

@@ -1,4 +1,4 @@
-import RootShell from "@/components/RootShell";
+import RootShell from "@/components/layout/RootShell";
 import { layoutMetadata } from "@/i18n/metadata";
 
 export const metadata = layoutMetadata("cs");

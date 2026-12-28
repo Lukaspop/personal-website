@@ -11,16 +11,28 @@
     "about": "About",
     "projects": "Projects",
     "contact": "Contact",
-    "switchLanguage": "switch language",
-    "languageName": "English"
+    "switchLanguage": "Switch to Czech (CS)",
+    "menu": "Menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "changeColor": "Change the site color",
+    "colors": { "red": "Red", "amber": "Yellow", "green": "Green", "blue": "Blue" },
+    "toggleLight": "Pull the cord: light or dark site",
+    "awayTitle": "Still here…"
   },
   "footer": {
-    "location": "Prague | Liberec",
+    "location": "Liberec & Prague",
     "quickLinks": "Quick links",
     "legal": "Legal",
     "cookies": "Cookies",
     "privacy": "Privacy policy",
     "reachMe": "Reach me"
+  },
+  "contact": {
+    "title": "Get in touch",
+    "copied": "Copied",
+    "copyHint": "Click to copy the address, or",
+    "mailLink": "open your email app"
   },
   "cookieConsent": {
     "consentModal": {
@@ -60,80 +72,49 @@
       "description": "I design and build websites and apps from initial design to final deployment. I also help increase visibility with SEO (Search Engine Optimization)."
     },
     "hero": "Websites where aesthetics meet performance",
-    "whoTitle": "Who am I?",
-    "whoText": "I almost forgot to introduce myself. My name is Lukáš\u00a0Pop and I focus on building websites and web applications from the initial concept to deployment. I care mainly about performance and sustainability, while trying to wrap this combination in a visually appealing design.",
-    "moreText": "If you’d like to learn more about me in detail, read more here →",
-    "moreLink": "More about me",
+    "whoTitle": "Who I am",
+    "whoText": "I’m Lukáš, a full-stack developer based between Liberec and Prague. I can design a website, build it and get it onto a server. I care about it being fast, easy to develop further and good to look at.",
+    "moreLink": "My story and experience",
     "servicesTitle": "Services",
     "services": [
       {
-        "title": "Custom Presentation Website",
-        "description": "I will guide you through the entire process from the initial design to deployment and create a website that helps present you or your brand."
+        "title": "Custom website",
+        "description": "From the first design to deployment. Click the name and type in your own."
       },
       {
-        "title": "Web Application",
-        "description": "I will create a custom solution that saves you time and improves the user experience on your website."
+        "title": "Web apps and automation",
+        "description": "A calculator won’t knock you off your chair. But you do a lot of things by hand and you don’t have to. I can automate almost anything and save you time."
       },
       {
-        "title": "SEO & Online Visibility",
-        "description": "I will improve your search engine rankings, set up Google Analytics, create a Google Business profile and fix issues on your website."
+        "title": "SEO and online visibility",
+        "description": "So that people find you in search and know why to click. I also set up Google Analytics and your business profile."
       }
     ],
     "projectsTitle": "Selected Projects",
-    "projectsText": "This is only a small selection of my work. If you’re interested in more projects and details, visit →",
-    "projectsLink": "all projects",
-    "projects": [
-      {
-        "title": "Personal Website",
-        "description": "This project is my latest work and has strong personal value for me. The biggest challenge was the design itself, which I reached only after several iterations and searching for the right direction.",
-        "image": "/private-images/personalWebsiteProject.jpg",
-        "imageAlt": "Screenshot of Lukaspop personal website",
-        "year": "2026",
-        "skills": ["Figma", "Next.js", "Tailwind", "SEO"],
-        "link": "/"
-      },
-      {
-        "title": "Cutouts",
-        "description": "The website for the Irish band Cutouts was created based on their logo, Instagram and a recording of their live performance. From these materials, I created several designs in Figma, which gradually evolved into the final version of the website. The artwork created for the site may also appear on their future merchandise.",
-        "image": "/private-images/cutoutsWebsiteProject.jpg",
-        "imageAlt": "Screenshot of Cutouts band website",
-        "year": "2025",
-        "skills": ["Figma", "WordPress", "MailerLite"],
-        "link": "https://cutouts.ie"
-      },
-      {
-        "title": "Pixel Dread",
-        "description": "In this project I encountered SEO for the first time. It is a website for the mobile application Pixel Dread by Jan S. Kostlán. The backend of the project is very high quality, especially the instance communication system, but visually the website does not match its technical level. That is why I am preparing a redesign and adjusting some SEO elements. The project is also part of my graduation work.",
-        "image": "/private-images/pixeldreadWebsiteProject.jpg",
-        "imageAlt": "Screenshot of Pixel Dread website",
-        "year": "2025",
-        "skills": ["ASP.NET", "REST API", "React", "SQL", "SEO", "Google Analytics"]
-      }
-    ]
+    "projectsLink": "All projects",
+    "role": "Full-stack developer, Liberec & Prague",
+    "projectsCta": "View projects",
+    "contactCta": "Email me",
+    "demo": {
+      "menu": ["About", "Services", "Contact"],
+      "company": "Your company",
+      "companyLabel": "Your company name",
+      "welcome": "Welcome to",
+      "question": "How many hours a week does manual work take you?",
+      "hours": "hours",
+      "perYear": "a year at {h} h a week",
+      "found": "The first thing people click."
+    }
   },
   "about": {
     "meta": {
       "title": "About me",
       "description": "My name is Lukas Pop, and this page outlines my experiences and significant steps that have brought me to where I am now."
     },
-    "title": "About me",
-    "intro": "Hi, my name is Lukas and on this page, you can find an overview of my experience, what I do, and what led me to building websites.",
-    "text": "I see websites as a form of modern art that, beyond their visual side, help brands grow and reach new customers.",
-    "focusLabel": "Focus",
-    "focusText": "Full-stack web and mobile development",
-    "outsideLabel": "Outside tech",
-    "outsideText": "Fitness, certified personal trainer",
-    "imageAlt": "Lukas Pop",
-    "experienceTitle": "What I have experience in",
-    "experienceText": "I mainly focus on frontend development, as it’s where I have the most experience, but I’m also open to other technologies.",
-    "techGroups": {
-      "frontend": "Frontend",
-      "backend": "Backend",
-      "mobile": "Mobile",
-      "tools": "Tools"
-    },
+    "text": "I see websites as a form of art that also helps brands grow and reach new customers. When I’m not coding, I work out. I’m a certified personal trainer.",
+    "experienceTitle": "What I work with",
+    "experienceText": "The bigger logos are what I use the most. Go ahead, grab one and throw it.",
     "timelineHeading": "My journey",
-    "timelineSubheading": "The path that brought me where I am today.",
     "timeline": [
       {
         "year": "2011",
@@ -158,12 +139,14 @@
       {
         "year": "2025",
         "title": "Graduation",
-        "description": "Finishing secondary school, which taught me much more than I originally expected."
+        "description": "Finishing secondary school, which taught me much more than I originally expected.",
+        "image": "/private-images/pixeldreadWebsiteProject.jpg"
       },
       {
         "year": "2025",
         "title": "Erasmus+ & Digital Funnel",
-        "description": "After finishing school, I went to Ireland for Erasmus, where I gained valuable experience, mainly in collaboration, and got more into SEO."
+        "description": "After finishing school, I went to Ireland for Erasmus, where I gained valuable experience, mainly in collaboration, and got more into SEO.",
+        "image": "/private-images/pensioncalculatorProject.jpg"
       },
       {
         "year": "2025",
@@ -173,125 +156,251 @@
       {
         "year": "2025",
         "title": "Freelancing & Digital Funnel",
-        "description": "My collaboration with Digital Funnel continued even after Erasmus. A colleague even referred me to a project for a local band, for which I’m still very grateful. If you’re reading this, thanks, Gene."
+        "description": "My collaboration with Digital Funnel continued even after Erasmus. A colleague even referred me to a project for a local band, for which I’m still very grateful. If you’re reading this, thanks, Gene.",
+        "image": "/private-images/cutouts-web.jpg"
       },
       {
         "year": "2026",
         "title": "UX Fans",
-        "description": "I joined UX Fans in Liberec as a full-stack developer. I work on web and mobile apps for clients such as Kalkulátor.cz, Centropol and RehaTab."
+        "description": "I joined UX Fans in Liberec as a full-stack developer, working on web and mobile apps for clients. I have gained a lot of experience here, grown in seniority and learned to make better use of AI in development, especially Claude Code."
       },
       {
-        "year": "2026",
+        "year": "2027",
         "title": "Future",
-        "description": "The future is hard to predict, but if you would like to be part of it, feel free to reach out.",
-        "dashed": true
+        "description": "The future is hard to predict, but if you would like to be part of it, feel free to reach out."
       }
-    ]
+    ],
+    "moreTech": "Also",
+    "uses": {
+      "React": "Building websites and apps from components.",
+      "Next.js": "React websites that load fast and are easy to find on Google.",
+      "TypeScript": "JavaScript with types, it catches mistakes before users do.",
+      "PHP": "The server side of websites and apps.",
+      "Symfony": "A PHP framework for larger apps and APIs.",
+      "GraphQL": "An API where the app takes only the data it needs.",
+      "PostgreSQL": "The database that stores the app's data.",
+      "Claude Code": "AI that helps write and check code right in the project.",
+      "Tailwind": "Styling written right on the elements.",
+      "JavaScript": "Everything that moves and responds on a page.",
+      "Docker": "Apps run the same everywhere, on a laptop and on a server.",
+      "Figma": "Designing the look before writing any code.",
+      "GitLab CI/CD": "Automatic tests and deployment after every change.",
+      "WordPress": "Websites whose content the client can edit.",
+      "Three.js": "3D graphics in the browser, like the waves on the home page.",
+      "Node.js": "JavaScript outside the browser, on a server.",
+      "C#": "The server side of apps in ASP.NET.",
+      "Python": "Scripts and data processing.",
+      "RabbitMQ": "A queue for jobs processed in the background.",
+      "Capacitor": "Turns a web app into a mobile one for iOS and Android.",
+      "Firebase": "Ready-made sign-in, database and notifications from Google."
+    }
   },
   "projects": {
     "meta": {
       "title": "Projects",
-      "description": "These are my published and completed projects, sorted from the most recent. They reflect how my work has evolved over time."
+      "description": "Websites, calculators, a game and a typing trainer. Projects I have worked on, newest first."
     },
     "title": "Projects",
-    "text": "These are my published and completed projects, sorted from the most recent. They reflect how my work has evolved over time.",
+    "text": "Websites, calculators, a game and a typing trainer, newest first.",
     "items": [
       {
+        "title": "Všemi deseti",
+        "description": "A touch-typing trainer for the Czech QWERTZ keyboard on a Mac. The lessons go from the home row through accented letters to continuous text, and a hint for every character shows which finger types it. I wrote it in JavaScript without external libraries, and it runs in the browser or as a Mac app.",
+        "imageAlt": "The Všemi deseti typing trainer",
+        "video": "/videos/vsemi-deseti-v1",
+        "featured": true,
+        "year": "2026",
+        "skills": ["JavaScript", "CSS", "Swift"],
+        "slug": "vsemi-deseti"
+      },
+      {
+        "title": "Hospodský Brawl",
+        "description": "A first-person game in which you defend a pub against waves of drunks. I wrote it in TypeScript with Three.js and Rapier physics, and most of the graphics are generated in code. It runs in a desktop browser and stays private, for a group of friends.",
+        "imageAlt": "Gameplay from Hospodský Brawl",
+        "video": "/videos/hospodsky-brawl-v1",
+        "featured": true,
+        "year": "2026",
+        "skills": ["TypeScript", "Three.js", "Rapier", "Vite"],
+        "slug": "hospodsky-brawl"
+      },
+      {
         "title": "Personal Website",
-        "description": "A project I worked on over a longer period of time, going through several complete redesigns before reaching its current form. Each version pushed me closer to a result I’m genuinely satisfied with today. The main focus is on performance and SEO.",
-        "image": "/private-images/personalWebsiteProject.jpg",
+        "description": "The website you are on right now. I designed it in Figma, took it through several complete redesigns and built it with Next.js and Tailwind. I focus on performance and SEO.",
         "imageAlt": "Lukaspop personal website",
+        "video": "/videos/osobni-stranka-v1",
         "year": "2026",
         "skills": ["Figma", "Next.js", "Tailwind", "SEO"],
-        "link": "/"
+        "slug": "osobni-stranka"
       },
       {
         "title": "Cutouts",
-        "description": "A project for a small Irish band that was offered to me by a colleague. At the beginning, I only had their logo and a short live performance recording, which made it an interesting challenge. I designed the entire website and background artwork based on the overall vibe and impression. The artwork received such positive feedback that the band is considering turning it into merchandise.",
-        "image": "/private-images/cutoutsWebsiteProject.jpg",
-        "imageAlt": "Cutouts website",
+        "description": "The Irish band Cutouts needed a website, and all there was to start from was their logo, Instagram and a short live recording. I prepared several designs in Figma, created the background artwork and built the site on WordPress. The band responded well to the artwork and is considering using it on merch.",
+        "image": "/private-images/cutouts-web.jpg",
+        "imageAlt": "Website of the band Cutouts",
+        "featured": true,
         "year": "2025",
         "skills": ["Figma", "WordPress", "MailerLite"],
-        "link": "https://cutouts.ie"
-      },
-      {
-        "title": "Pixel Dread",
-        "description": "This roughly 120-hour project has the cleanest backend and communication structure I’ve built so far. It was also my graduation project, although visually it doesn’t quite match the level of functionality it delivers.",
-        "image": "/private-images/pixeldreadWebsiteProject.jpg",
-        "imageAlt": "Pixel Dread website",
-        "year": "2025",
-        "skills": ["ASP.NET", "React", "SQL", "SEO"]
+        "link": "https://cutouts.ie",
+        "slug": "cutouts"
       },
       {
         "title": "Solar Panel Calculator",
-        "description": "A custom-built calculator created for a client. It builds on a previously successful project, this time developed in collaboration with an international team.",
+        "description": "A solar panel calculator built to an Irish client’s requirements. I built on my earlier pension calculator, prepared the design in Figma and programmed the solution in PHP for WordPress. The calculator is available on the client’s website.",
         "image": "/private-images/solarpanelcalculatorProject.jpg",
-        "imageAlt": "Solar calculator showcase",
+        "imageAlt": "Solar panel calculator",
         "year": "2025",
         "skills": ["PHP", "WordPress", "Figma"],
-        "link": "https://buckleyelectrical.ie/solar-panel-calculator/"
+        "link": "https://buckleyelectrical.ie/solar-panel-calculator/",
+        "slug": "solar-panel-calculator"
       },
       {
         "title": "Pension Calculator",
-        "description": "My final project at Digital Funnel during my Erasmus placement. I was responsible for client communication, solution design, as well as implementation and testing.",
+        "description": "A pension calculator, my last project at Digital Funnel during my Erasmus placement. I studied how the calculation works, designed and programmed the solution and presented it to the client. The annual interest rates can be edited in the admin.",
         "image": "/private-images/pensioncalculatorProject.jpg",
-        "imageAlt": "Pension calculator showcase",
+        "imageAlt": "Pension calculator",
         "year": "2025",
         "skills": ["PHP", "WordPress", "Figma"],
-        "link": "https://gsbcapital.ie/pensions-and-wealth-management/pension-calculator/"
+        "link": "https://gsbcapital.ie/pensions-and-wealth-management/pension-calculator/",
+        "slug": "pension-calculator"
       },
       {
-        "title": "Sheep Monopoly",
-        "description": "The project itself is finished, I just still need to properly document and describe it.",
-        "image": "/private-images/sheepmonopolyProject.jpg",
-        "imageAlt": "Sheep Monopoly project",
-        "year": "2024",
-        "skills": ["React", "Figma"],
-        "link": "https://pslib-cz.github.io/2023-p3a-mpa-react-project-Lukypop"
+        "title": "Pixel Dread",
+        "description": "A website for the mobile app Pixel Dread by Jan S. Kostlán, built as part of my graduation project. I built an extensible ASP.NET backend and a React website whose content is managed through a custom CMS. It was also my first experience with SEO.",
+        "image": "/private-images/pixeldreadWebsiteProject.jpg",
+        "imageAlt": "Pixel Dread website",
+        "featured": true,
+        "year": "2025",
+        "skills": ["ASP.NET", "REST API", "React", "SQL", "SEO", "Google Analytics"],
+        "slug": "pixel-dread"
       }
-    ]
+    ],
+    "playVideo": "Play video",
+    "pauseVideo": "Pause video",
+    "caseLink": "About the project",
+    "newTab": "opens in a new tab",
+    "back": "All projects",
+    "next": "Next project",
+    "year": "Year",
+    "role": "My role",
+    "tech": "Technologies",
+    "plain": "Explain it simply",
+    "technical": "Explain it to a developer",
+    "visit": "Visit"
   },
   "cookies": {
     "meta": {
       "title": "Cookies",
-      "description": "I design and build websites and apps from initial design to final deployment. I also help increase visibility with SEO (Search Engine Optimization)."
+      "description": "Which cookies lukaspop.com stores, what they are for and how to delete them."
     },
     "title": "Cookies",
-    "intro": "This website uses cookies to ensure proper functioning and to improve the user experience. They help us analyze traffic and optimize the website's performance.",
-    "usedTitle": "What Cookies Do We Use?",
-    "essentialTitle": "Essential Cookies",
-    "essentialText": "These ensure basic website functions such as security and navigation (legal basis: legitimate interest).",
-    "analyticalTitle": "Analytical Cookies",
-    "analyticalText": "These help us understand how visitors use the site (Google Analytics, Tag Manager). These cookies are only stored with your consent.",
-    "manageTitle": "How to Manage Cookies?",
-    "manageText": "You can change your cookie settings in your browser or through the cookie bar. You can withdraw your consent at any time.",
-    "toolsTitle": "Tools Used",
-    "toolsText": "This website uses Google Analytics and Google Tag Manager for traffic analysis and user behavior tracking. Data is anonymized and used solely for improving the website.",
-    "moreInfo": "For more information, please refer to the",
-    "moreInfoLink": "Google Privacy Policy",
-    "retentionTitle": "Retention Period",
-    "retentionText": "Cookies are stored for as long as necessary for their function, but no longer than the period specified by third parties (e.g., Google Analytics).",
-    "controllerTitle": "Data Controller",
-    "controllerText": "The data controller is Lukáš Pop. If you have any questions, you can contact me at"
+    "intro": "This site only remembers what you set on it yourself. It does not track you and has no analytics or ads.",
+    "sections": [
+      {
+        "title": "What is stored",
+        "text": ["Each cookie is created only once you change or choose one of these things."],
+        "list": [
+          {
+            "name": "theme",
+            "use": "Whether you have the light on or off.",
+            "time": "1 year"
+          },
+          {
+            "name": "accent",
+            "use": "The site color you picked.",
+            "time": "1 year"
+          },
+          {
+            "name": "lang",
+            "use": "The language you switched to.",
+            "time": "1 year"
+          },
+          {
+            "name": "cc_cookie",
+            "use": "Your choice in the cookie bar, so it does not ask again.",
+            "time": "6 months"
+          }
+        ]
+      },
+      {
+        "title": "Analytics cookies",
+        "text": [
+          "There are none. The cookie bar does ask about them, but even if you allow them, nothing else is stored."
+        ]
+      },
+      {
+        "title": "How to delete cookies",
+        "text": [
+          "You can delete them in your browser settings. The site will keep working, it will just go back to its original color and turn the light off."
+        ]
+      },
+      {
+        "title": "Contact",
+        "text": [
+          "I, Lukáš Pop, am responsible for this site. Ask me anything at [mail:hello@lukaspop.com]. The [privacy:Privacy policy] page explains what happens with personal data."
+        ]
+      }
+    ],
+    "updated": "Updated 28 December 2026"
   },
   "privacy": {
     "meta": {
-      "title": "Privacy Policy",
-      "description": "I design and build websites and apps from initial design to final deployment. I also help increase visibility with SEO (Search Engine Optimization)."
+      "title": "Privacy policy",
+      "description": "What personal data lukaspop.com processes, why, and what rights you have."
     },
-    "title": "Privacy Policy",
-    "intro": "We respect your privacy and are committed to protecting your personal data. This document explains what information we collect, how we use it, and the options you have for protecting your data.",
-    "collectionTitle": "1. Data Collection",
-    "collectionText": "On this website, we only collect anonymized data used for traffic analysis and improving website performance. This data includes:",
-    "collectionItem": "IP address, device type, browser, and other usage information that helps us improve our services.",
-    "googleTitle": "2. Google Analytics and Google Tag Manager",
-    "googleText": "This website uses Google Analytics and Google Tag Manager for traffic analysis and conversion tracking. Google Analytics collects anonymized data about visitor behavior, which helps us understand how users interact with our site. Google Tag Manager enables us to efficiently manage analytical and marketing tools on our website.",
-    "googleMore": "For more information about how Google Analytics handles your data, please read their",
-    "googleMoreLink": "privacy policy",
-    "rightsTitle": "3. Your Rights",
-    "rightsText": "You have the right to access the information we collect about you, and the right to correct or delete it. If you have any questions about the processing of your data, please contact us at",
-    "cookiesTitle": "4. Cookies Policy Links",
-    "cookiesText": "For more information about the use of cookies and how to manage them, please read our",
-    "cookiesLink": "Cookies Policy"
+    "title": "Privacy policy",
+    "intro": "This site has no sign-up, forms or analytics. I mostly get personal data only when you write to me yourself.",
+    "sections": [
+      {
+        "title": "Who is responsible",
+        "text": [
+          "The data controller is Lukáš Pop. You can write to me at [mail:hello@lukaspop.com]."
+        ]
+      },
+      {
+        "title": "When you write to me",
+        "text": [
+          "I process your email address, your name and whatever you tell me in the message. I use it only to reply and to discuss working together.",
+          "The legal basis is my legitimate interest in answering messages or, for an inquiry about work, steps taken before entering into a contract. I keep messages only for as long as I need them for this."
+        ]
+      },
+      {
+        "title": "When you browse the site",
+        "text": [
+          "To show you a page, the server processes your IP address and basic information about your browser. Cloudflare delivers the site and protects it from attacks, and it may process data outside the European Union. Details are in its [cloudflare:privacy policy].",
+          "The legal basis is my legitimate interest in keeping the site working and secure. I do not use this data to identify or track visitors."
+        ]
+      },
+      {
+        "title": "Cookies",
+        "text": [
+          "The site stores only your settings, such as the color and language. The full list is on the [cookies:Cookies] page."
+        ]
+      },
+      {
+        "title": "Your rights",
+        "text": [
+          "You can ask what data I have about you, get a copy, have it corrected or deleted, restrict its processing, and object to it. Just write to [mail:hello@lukaspop.com].",
+          "If you feel I am not handling your data properly, you can complain to the [uoou:Czech Office for Personal Data Protection]."
+        ]
+      }
+    ],
+    "updated": "Updated 28 December 2026"
+  },
+  "notFound": {
+    "title": "This page is not here",
+    "text": "Maybe it moved, maybe it never existed.",
+    "home": "Back to the homepage"
+  },
+  "secrets": {
+    "beer": {
+      "word": "beer",
+      "hint": "The secret word for this game is “{word}”. Type it on your keyboard anywhere on the site."
+    },
+    "disco": {
+      "word": "disco"
+    }
+  },
+  "play": {
+    "text": "Feel free to play with this site. Pull the [light:cord] at the top right or click the [color:plus] in the logo."
   }
 }
