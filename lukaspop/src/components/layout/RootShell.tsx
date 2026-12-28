@@ -48,12 +48,18 @@ export default function RootShell({
         </noscript>
       </head>
       <body>
+        <a
+          href="#content"
+          className="fixed top-4 left-6 z-30 bg-(--bg) px-4 py-2 text-white not-focus:sr-only"
+        >
+          {t.nav.skip}
+        </a>
         <JsonLd data={[person, website]} />
         <CookieConsentComponent locale={locale} translation={t.cookieConsent} />
 
         <Navbar locale={locale} t={t.nav} />
 
-        <main>{children}</main>
+        <main id="content">{children}</main>
 
         <Footer locale={locale} />
 

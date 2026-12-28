@@ -12,7 +12,7 @@ export default function MacWindow({
   children: ReactNode;
 }) {
   return (
-    <div className="overflow-hidden rounded-xl border border-(--window-edge) bg-(--window) shadow-[0_24px_60px_rgb(0_0_0/0.35)]">
+    <div className="overflow-hidden rounded-xl border border-(--window-edge) bg-(--window) shadow-[0_24px_60px_rgb(0_0_0/0.35)] **:focus-visible:-outline-offset-3!">
       <div className="relative flex h-9 items-center px-4">
         <span aria-hidden className="flex gap-2">
           <span className="h-3 w-3 rounded-full bg-[#ff5f57]" />

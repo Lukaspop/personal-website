@@ -142,7 +142,7 @@ export default function Navbar({ locale, t }: { locale: Locale; t: Dictionary["n
   return (
     <header
       data-state={header}
-      className={`fixed inset-x-0 top-0 z-20 transition-[translate,background-color] duration-600 ease-[cubic-bezier(0.22,1,0.36,1)] focus-within:translate-y-0 motion-reduce:transition-none ${
+      className={`fixed inset-x-0 top-0 z-20 transition-[translate,background-color] duration-600 ease-[cubic-bezier(0.22,1,0.36,1)] has-focus-visible:translate-y-0 motion-reduce:transition-none ${
         header === "hidden" ? "-translate-y-[180%]" : ""
       } ${header === "top" ? "" : "bg-(--bg)"}`}
     >

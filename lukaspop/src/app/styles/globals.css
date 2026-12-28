@@ -19,6 +19,8 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    /* The header must not cover what the keyboard has just reached */
+    scroll-padding-top: 6rem;
   }
 
   body {

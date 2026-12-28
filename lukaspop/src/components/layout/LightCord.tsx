@@ -17,7 +17,8 @@ export default function LightCord({ label, short }: { label: string; short: bool
 
   return (
     <motion.div
-      className="absolute top-0 right-0 origin-top"
+      // Only the cord itself is clickable, the box around it reaches over the page
+      className="pointer-events-none absolute top-0 right-0 origin-top"
       animate={still ? undefined : { rotate: [0, 7, -5, 3, -1.5, 0] }}
       transition={{ delay: 1.2, duration: 3, ease: "easeInOut" }}
     >
@@ -39,7 +40,7 @@ export default function LightCord({ label, short }: { label: string; short: bool
         whileTap={{ y: still ? 0 : 14 }}
         transition={{ type: "spring", stiffness: 500, damping: 14 }}
         // Over the content it must fit into the header
-        className={`group relative flex w-11 cursor-grab touch-none flex-col items-center transition-[top] duration-300 active:cursor-grabbing ${short ? "-top-20" : "-top-10"}`}
+        className={`group pointer-events-auto relative flex w-11 cursor-grab touch-none flex-col items-center transition-[top] duration-300 active:cursor-grabbing ${short ? "-top-20" : "-top-10"}`}
       >
         <span aria-hidden className="h-32 w-px bg-neutral-400" />
         <span

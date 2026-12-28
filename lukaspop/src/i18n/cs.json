@@ -16,6 +16,7 @@
     "openMenu": "Otevřít menu",
     "closeMenu": "Zavřít menu",
     "changeColor": "Změnit barvu webu",
+    "skip": "Přeskočit na obsah",
     "colors": { "red": "Červená", "amber": "Žlutá", "green": "Zelená", "blue": "Modrá" },
     "toggleLight": "Zatáhnout za šňůrku: světlý, nebo tmavý web",
     "awayTitle": "Ještě jsem tady…"

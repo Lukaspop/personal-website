@@ -186,7 +186,7 @@ export default function LogoPile({ t }: { t: Dictionary["about"] }) {
             aria-label={name}
             onFocus={() => setName(name)}
             onPointerEnter={() => setName(name)}
-            className={`absolute top-0 left-0 cursor-grab touch-pan-y p-1 text-white select-none active:cursor-grabbing [&_*]:pointer-events-none [&_svg]:h-full! [&_svg]:w-full! [&>*]:h-full [&>*]:w-full ${dark ? "logo-dark" : ""}`}
+            className={`absolute top-0 left-0 cursor-grab touch-pan-y p-1 text-white -outline-offset-3! select-none active:cursor-grabbing [&_*]:pointer-events-none [&_svg]:h-full! [&_svg]:w-full! [&>*]:h-full [&>*]:w-full ${dark ? "logo-dark" : ""}`}
           >
             <Icon size={48} />
           </button>

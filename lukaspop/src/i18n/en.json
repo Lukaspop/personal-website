@@ -16,6 +16,7 @@
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "changeColor": "Change the site color",
+    "skip": "Skip to content",
     "colors": { "red": "Red", "amber": "Yellow", "green": "Green", "blue": "Blue" },
     "toggleLight": "Pull the cord: light or dark site",
     "awayTitle": "Still here…"
