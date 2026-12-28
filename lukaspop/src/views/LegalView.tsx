@@ -1,21 +1,13 @@
 import Link from "next/link";
 import PageWrapper from "@/components/layout/PageWrapper";
-import { MAIL, pagePath, type Locale } from "@/lib/routes";
+import { MAIL } from "@/lib/routes";
 import { nbsp } from "@/lib/typography";
 import type { Dictionary } from "@/i18n";
 
-/** Cookies and privacy. Links are written in the texts as [target:words]. */
-export default function LegalView({
-  locale,
-  t,
-}: {
-  locale: Locale;
-  t: Dictionary["cookies"] | Dictionary["privacy"];
-}) {
+/** Privacy policy. Links are written in the texts as [target:words]. */
+export default function LegalView({ t }: { t: Dictionary["privacy"] }) {
   const targets: Record<string, string> = {
     mail: `mailto:${MAIL}`,
-    cookies: pagePath("cookies", locale),
-    privacy: pagePath("privacy", locale),
     cloudflare: "https://www.cloudflare.com/privacypolicy/",
     uoou: "https://uoou.gov.cz",
   };

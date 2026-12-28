@@ -25,7 +25,6 @@
     "location": "Liberec & Praha",
     "quickLinks": "Rychlé odkazy",
     "legal": "Právní informace",
-    "cookies": "Cookies",
     "privacy": "Ochrana osobních údajů",
     "reachMe": "Kontakt"
   },
@@ -256,58 +255,10 @@
     "technical": "Vysvětlit vývojáři",
     "visit": "Otevřít"
   },
-  "cookies": {
-    "meta": {
-      "title": "Cookies",
-      "description": "Jaké cookies web lukaspop.com ukládá, k čemu slouží a jak je smazat."
-    },
-    "title": "Cookies",
-    "intro": "Tento web si pamatuje jen to, co si na něm sami nastavíte. Nesleduje vás, nemá analytiku ani reklamy.",
-    "sections": [
-      {
-        "title": "Co se ukládá",
-        "text": ["Každá cookie vznikne až ve chvíli, kdy něco z toho změníte nebo vyberete."],
-        "list": [
-          {
-            "name": "theme",
-            "use": "Jestli máte rozsvíceno, nebo zhasnuto.",
-            "time": "1 rok"
-          },
-          {
-            "name": "accent",
-            "use": "Barva webu, kterou jste si vybrali.",
-            "time": "1 rok"
-          },
-          {
-            "name": "lang",
-            "use": "Jazyk, který jste si přepnuli.",
-            "time": "1 rok"
-          }
-        ]
-      },
-      {
-        "title": "Analytické cookies",
-        "text": ["Žádné tu nejsou, a proto se vás web ani neptá na souhlas."]
-      },
-      {
-        "title": "Jak cookies smazat",
-        "text": [
-          "Smažete je v nastavení prohlížeče. Web bude fungovat dál, jen se vrátí do původní barvy a zhasne."
-        ]
-      },
-      {
-        "title": "Kontakt",
-        "text": [
-          "Za web odpovídám já, Lukáš Pop. Na cokoli se zeptejte na [mail:hello@lukaspop.com]. Co se děje s osobními údaji, najdete na stránce [privacy:Ochrana osobních údajů]."
-        ]
-      }
-    ],
-    "updated": "Aktualizováno 28. 12. 2026"
-  },
   "privacy": {
     "meta": {
       "title": "Ochrana osobních údajů",
-      "description": "Jaké osobní údaje web lukaspop.com zpracovává, proč a jaká máte práva."
+      "description": "Jaké osobní údaje web lukaspop.com zpracovává, jaké cookies ukládá a jaká máte práva."
     },
     "title": "Ochrana osobních údajů",
     "intro": "Web nemá registraci, formuláře ani analytiku. Osobní údaje se ke mně dostanou hlavně tehdy, když mi sami napíšete.",
@@ -335,7 +286,13 @@
       {
         "title": "Cookies",
         "text": [
-          "Web ukládá jen vaše nastavení, například barvu a jazyk. Přesný seznam je na stránce [cookies:Cookies]."
+          "Web si pamatuje jen to, co si na něm sami nastavíte. Každá cookie vznikne až ve chvíli, kdy něco z toho změníte.",
+          "Analytické ani reklamní cookies tu nejsou, a proto se vás web neptá na souhlas. Uložené cookies smažete v nastavení prohlížeče. Web bude fungovat dál, jen se vrátí do původního vzhledu."
+        ],
+        "list": [
+          { "name": "theme", "use": "Jestli máte rozsvíceno, nebo zhasnuto.", "time": "1 rok" },
+          { "name": "accent", "use": "Barva webu, kterou jste si vybrali.", "time": "1 rok" },
+          { "name": "lang", "use": "Jazyk, který jste si přepnuli.", "time": "1 rok" }
         ]
       },
       {

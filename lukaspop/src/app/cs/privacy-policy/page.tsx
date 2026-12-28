@@ -5,5 +5,5 @@ import LegalView from "@/views/LegalView";
 export const metadata = pageMetadata("cs", "privacy");
 
 export default function Page() {
-  return <LegalView locale="cs" t={getDictionary("cs").privacy} />;
+  return <LegalView t={getDictionary("cs").privacy} />;
 }

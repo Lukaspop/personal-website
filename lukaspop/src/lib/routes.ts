@@ -8,7 +8,6 @@ const pages = {
   home: { en: "/", cs: "/cs" },
   about: { en: "/about-me", cs: "/cs/o-mne" },
   projects: { en: "/projects", cs: "/cs/projekty" },
-  cookies: { en: "/cookies", cs: "/cs/cookies" },
   privacy: { en: "/privacy-policy", cs: "/cs/privacy-policy" },
 } as const;
 export type PageKey = keyof typeof pages;

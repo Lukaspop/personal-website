@@ -51,15 +51,6 @@ export default function Footer({ locale }: { locale: Locale }) {
             <ul className="text-sm">
               <li>
                 <Link
-                  href={pagePath("cookies", locale)}
-                  className="inline-block py-2 text-neutral-400 hover:text-white md:py-1"
-                >
-                  {t.cookies}
-                </Link>
-              </li>
-
-              <li>
-                <Link
                   href={pagePath("privacy", locale)}
                   className="inline-block py-2 text-neutral-400 hover:text-white md:py-1"
                 >

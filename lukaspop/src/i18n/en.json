@@ -25,7 +25,6 @@
     "location": "Liberec & Prague",
     "quickLinks": "Quick links",
     "legal": "Legal",
-    "cookies": "Cookies",
     "privacy": "Privacy policy",
     "reachMe": "Reach me"
   },
@@ -256,58 +255,10 @@
     "technical": "Explain it to a developer",
     "visit": "Visit"
   },
-  "cookies": {
-    "meta": {
-      "title": "Cookies",
-      "description": "Which cookies lukaspop.com stores, what they are for and how to delete them."
-    },
-    "title": "Cookies",
-    "intro": "This site only remembers what you set on it yourself. It does not track you and has no analytics or ads.",
-    "sections": [
-      {
-        "title": "What is stored",
-        "text": ["Each cookie is created only once you change or choose one of these things."],
-        "list": [
-          {
-            "name": "theme",
-            "use": "Whether you have the light on or off.",
-            "time": "1 year"
-          },
-          {
-            "name": "accent",
-            "use": "The site color you picked.",
-            "time": "1 year"
-          },
-          {
-            "name": "lang",
-            "use": "The language you switched to.",
-            "time": "1 year"
-          }
-        ]
-      },
-      {
-        "title": "Analytics cookies",
-        "text": ["There are none, so the site does not ask for your consent either."]
-      },
-      {
-        "title": "How to delete cookies",
-        "text": [
-          "You can delete them in your browser settings. The site will keep working, it will just go back to its original color and turn the light off."
-        ]
-      },
-      {
-        "title": "Contact",
-        "text": [
-          "I, Lukáš Pop, am responsible for this site. Ask me anything at [mail:hello@lukaspop.com]. The [privacy:Privacy policy] page explains what happens with personal data."
-        ]
-      }
-    ],
-    "updated": "Updated 28 December 2026"
-  },
   "privacy": {
     "meta": {
       "title": "Privacy policy",
-      "description": "What personal data lukaspop.com processes, why, and what rights you have."
+      "description": "What personal data lukaspop.com processes, which cookies it stores and what rights you have."
     },
     "title": "Privacy policy",
     "intro": "This site has no sign-up, forms or analytics. I mostly get personal data only when you write to me yourself.",
@@ -335,7 +286,13 @@
       {
         "title": "Cookies",
         "text": [
-          "The site stores only your settings, such as the color and language. The full list is on the [cookies:Cookies] page."
+          "The site only remembers what you set on it yourself. Each cookie is created only once you change one of these things.",
+          "There are no analytics or advertising cookies, so the site does not ask for your consent. You can delete the stored cookies in your browser settings. The site will keep working, it will just go back to its original look."
+        ],
+        "list": [
+          { "name": "theme", "use": "Whether you have the light on or off.", "time": "1 year" },
+          { "name": "accent", "use": "The site color you picked.", "time": "1 year" },
+          { "name": "lang", "use": "The language you switched to.", "time": "1 year" }
         ]
       },
       {
