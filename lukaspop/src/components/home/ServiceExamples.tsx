@@ -1,6 +1,6 @@
 "use client";
 
-import { Search } from "lucide-react";
+import { Pencil, Search } from "lucide-react";
 import { useState, type ReactNode } from "react";
 import type { Locale } from "@/lib/routes";
 import { nbsp } from "@/lib/typography";
@@ -67,24 +67,30 @@ export default function ServiceExamples({
           <span key={item}>{item}</span>
         ))}
       </p>
-      <div>
-        <p className="text-white">{demo.welcome}</p>
+      <label className="group block cursor-text">
+        <span className="text-white">{demo.companyLabel}</span>
         {/* The longer the name, the smaller the letters */}
-        <input
-          value={company}
-          onChange={(e) => setCompany(e.target.value)}
-          onFocus={(e) => e.target.select()}
-          aria-label={demo.companyLabel}
-          placeholder={demo.company}
-          maxLength={24}
-          autoComplete="off"
-          spellCheck={false}
-          className={`${big} focus:border-primary w-full border-b border-white/25 bg-transparent pb-1 outline-none! placeholder:text-neutral-500 hover:border-white focus:shadow-[0_1px_0_var(--color-primary)]`}
-          style={{
-            fontSize: `clamp(1rem, ${100 / (Math.max(company.length, 5) * 0.68)}cqw, 3rem)`,
-          }}
-        />
-      </div>
+        <span className="border-primary mt-1 flex items-center gap-3 border-b-2 pb-1 group-focus-within:border-white group-hover:border-white">
+          <input
+            value={company}
+            onChange={(e) => setCompany(e.target.value)}
+            onFocus={(e) => e.target.select()}
+            placeholder={demo.company}
+            maxLength={24}
+            autoComplete="off"
+            spellCheck={false}
+            className={`${big} w-full min-w-0 bg-transparent outline-none! placeholder:text-neutral-500`}
+            style={{
+              fontSize: `clamp(1rem, ${88 / (Math.max(company.length, 5) * 0.68)}cqw, 3rem)`,
+            }}
+          />
+          <Pencil
+            aria-hidden
+            size={20}
+            className="group-focus-within:text-primary shrink-0 text-white transition-colors"
+          />
+        </span>
+      </label>
     </Example>,
 
     <Example key="app">
@@ -96,7 +102,7 @@ export default function ServiceExamples({
           id="hours"
           type="range"
           min={1}
-          max={20}
+          max={15}
           value={hours}
           onChange={(e) => setHours(Number(e.target.value))}
           className="accent-primary mt-5 w-full cursor-pointer"

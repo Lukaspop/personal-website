@@ -35,38 +35,6 @@
     "copyHint": "Kliknutím adresu zkopírujete, nebo rovnou",
     "mailLink": "otevřete e-mail"
   },
-  "cookieConsent": {
-    "consentModal": {
-      "title": "Používáme cookies",
-      "description": "Tato stránka používá cookies pro zajištění nejlepšího zážitku na webu.",
-      "acceptAllBtn": "Přijmout vše",
-      "acceptNecessaryBtn": "Odmítnout vše",
-      "showPreferencesBtn": "Spravovat individuální preference"
-    },
-    "preferencesModal": {
-      "title": "Spravujte preference cookies",
-      "acceptAllBtn": "Přijmout vše",
-      "acceptNecessaryBtn": "Odmítnout vše",
-      "savePreferencesBtn": "Uložit preference",
-      "closeIconLabel": "Zavřít modal",
-      "sections": [
-        {
-          "title": "Nezbytné cookies",
-          "description": "Tyto cookies jsou nezbytné pro správné fungování webu a nelze je zakázat.",
-          "linkedCategory": "necessary"
-        },
-        {
-          "title": "Výkonnostní a analytické cookies",
-          "description": "Tyto cookies shromažďují informace o tom, jak používáte náš web. Všechna data jsou anonymizována a nelze je použít k identifikaci.",
-          "linkedCategory": "analytics"
-        },
-        {
-          "title": "Více informací",
-          "description": "Pro jakékoli dotazy ohledně mojí politiky cookies a vašich možností, prosím <a href=\"/cs/cookies\">navštivte stránku cookies</a>"
-        }
-      ]
-    }
-  },
   "home": {
     "meta": {
       "title": "Lukáš Pop | Weby, kde se estetika setkává s výkonem",
@@ -80,7 +48,7 @@
     "services": [
       {
         "title": "Prezentační web na míru",
-        "description": "Od prvního návrhu až po nasazení. Klikněte na název a napište tam ten svůj."
+        "description": "Od prvního návrhu až po nasazení."
       },
       {
         "title": "Webové aplikace a automatizace",
@@ -99,8 +67,7 @@
     "demo": {
       "menu": ["O nás", "Služby", "Kontakt"],
       "company": "Vaše firma",
-      "companyLabel": "Název vaší firmy",
-      "welcome": "Vítejte na webu",
+      "companyLabel": "Napište sem název své firmy",
       "question": "Kolik hodin týdně vám bere ruční práce?",
       "hours": "hodin",
       "perYear": "za rok při {h} h týdně",
@@ -315,19 +282,12 @@
             "name": "lang",
             "use": "Jazyk, který jste si přepnuli.",
             "time": "1 rok"
-          },
-          {
-            "name": "cc_cookie",
-            "use": "Vaše volba v cookie liště, aby se neptala znovu.",
-            "time": "6 měsíců"
           }
         ]
       },
       {
         "title": "Analytické cookies",
-        "text": [
-          "Žádné tu nejsou. Cookie lišta se na ně sice ptá, ale i když je povolíte, nic dalšího se neuloží."
-        ]
+        "text": ["Žádné tu nejsou, a proto se vás web ani neptá na souhlas."]
       },
       {
         "title": "Jak cookies smazat",

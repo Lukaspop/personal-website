@@ -35,38 +35,6 @@
     "copyHint": "Click to copy the address, or",
     "mailLink": "open your email app"
   },
-  "cookieConsent": {
-    "consentModal": {
-      "title": "We use cookies",
-      "description": "This website uses cookies to ensure you get the best experience on our website.",
-      "acceptAllBtn": "Accept all",
-      "acceptNecessaryBtn": "Reject all",
-      "showPreferencesBtn": "Manage Individual preferences"
-    },
-    "preferencesModal": {
-      "title": "Manage your cookie preferences",
-      "acceptAllBtn": "Accept all",
-      "acceptNecessaryBtn": "Reject all",
-      "savePreferencesBtn": "Save Preferences",
-      "closeIconLabel": "Close modal",
-      "sections": [
-        {
-          "title": "Strictly Necessary cookies",
-          "description": "These cookies are essential for the proper functioning of the website and cannot be disabled.",
-          "linkedCategory": "necessary"
-        },
-        {
-          "title": "Performance and Analytics",
-          "description": "These cookies collect information about how you use our website. All of the data is anonymized and cannot be used to identify you.",
-          "linkedCategory": "analytics"
-        },
-        {
-          "title": "More information",
-          "description": "For any queries in relation to my policy on cookies and your choices, please <a href=\"/cookies\">visit the cookie policy page</a>"
-        }
-      ]
-    }
-  },
   "home": {
     "meta": {
       "title": "Lukaspop | Websites where aesthetics meet performance",
@@ -80,7 +48,7 @@
     "services": [
       {
         "title": "Custom website",
-        "description": "From the first design to deployment. Click the name and type in your own."
+        "description": "From the first design to deployment."
       },
       {
         "title": "Web apps and automation",
@@ -99,8 +67,7 @@
     "demo": {
       "menu": ["About", "Services", "Contact"],
       "company": "Your company",
-      "companyLabel": "Your company name",
-      "welcome": "Welcome to",
+      "companyLabel": "Type your company name here",
       "question": "How many hours a week does manual work take you?",
       "hours": "hours",
       "perYear": "a year at {h} h a week",
@@ -315,19 +282,12 @@
             "name": "lang",
             "use": "The language you switched to.",
             "time": "1 year"
-          },
-          {
-            "name": "cc_cookie",
-            "use": "Your choice in the cookie bar, so it does not ask again.",
-            "time": "6 months"
           }
         ]
       },
       {
         "title": "Analytics cookies",
-        "text": [
-          "There are none. The cookie bar does ask about them, but even if you allow them, nothing else is stored."
-        ]
+        "text": ["There are none, so the site does not ask for your consent either."]
       },
       {
         "title": "How to delete cookies",

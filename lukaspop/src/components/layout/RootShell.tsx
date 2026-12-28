@@ -2,7 +2,6 @@ import "@/app/styles/globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { Poppins, Outfit } from "next/font/google";
-import CookieConsentComponent from "@/components/layout/CookieConsentComponent";
 import JsonLd from "@/components/layout/JsonLd";
 import Secrets from "@/components/secrets/Secrets";
 import { getDictionary } from "@/i18n";
@@ -55,7 +54,6 @@ export default function RootShell({
           {t.nav.skip}
         </a>
         <JsonLd data={[person, website]} />
-        <CookieConsentComponent locale={locale} translation={t.cookieConsent} />
 
         <Navbar locale={locale} t={t.nav} />
 
