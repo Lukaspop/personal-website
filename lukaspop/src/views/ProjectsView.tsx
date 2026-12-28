@@ -31,7 +31,11 @@ export default function ProjectsView({ locale }: { locale: Locale }) {
 
   return (
     <div className="pt-28 pb-16 md:pb-24">
-      <ProjectCarousel heading={t.title} items={items} />
+      <ProjectCarousel
+        heading={t.title}
+        items={items}
+        labels={{ previous: t.previous, next: t.next }}
+      />
       <div className="mx-auto max-w-7xl px-6">
         <ContactSection locale={locale} />
       </div>

@@ -228,7 +228,7 @@
         "title": "Osobní stránka",
         "description": "Web, na kterém právě jste. Navrhl jsem ho ve Figmě, prošel několika kompletními redesigny a postavil jsem ho na Next.js a Tailwindu. Důraz kladu na výkon a SEO.",
         "imageAlt": "Osobní web Lukaspop",
-        "video": "/videos/osobni-stranka-v1",
+        "video": "/videos/osobni-stranka-v2",
         "year": "2026",
         "skills": ["Figma", "Next.js", "Tailwind", "SEO"],
         "slug": "osobni-stranka"
@@ -275,6 +275,7 @@
         "slug": "pixel-dread"
       }
     ],
+    "previous": "Předchozí projekt",
     "playVideo": "Přehrát video",
     "pauseVideo": "Pozastavit video",
     "caseLink": "O projektu",

@@ -228,7 +228,7 @@
         "title": "Personal Website",
         "description": "The website you are on right now. I designed it in Figma, took it through several complete redesigns and built it with Next.js and Tailwind. I focus on performance and SEO.",
         "imageAlt": "Lukaspop personal website",
-        "video": "/videos/osobni-stranka-v1",
+        "video": "/videos/osobni-stranka-v2",
         "year": "2026",
         "skills": ["Figma", "Next.js", "Tailwind", "SEO"],
         "slug": "osobni-stranka"
@@ -275,6 +275,7 @@
         "slug": "pixel-dread"
       }
     ],
+    "previous": "Previous project",
     "playVideo": "Play video",
     "pauseVideo": "Pause video",
     "caseLink": "About the project",

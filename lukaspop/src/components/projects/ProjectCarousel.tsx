@@ -9,6 +9,7 @@ import {
   wrap,
   type MotionValue,
 } from "framer-motion";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import Image from "next/image";
 import {
   useEffect,
@@ -85,7 +86,15 @@ function CarouselWindow({ position, index, count, front, onPick, children }: Win
 }
 
 /** Projects as windows on a desktop: one in front, its neighbours peek out from behind it. */
-export default function ProjectCarousel({ heading, items }: { heading: string; items: Item[] }) {
+export default function ProjectCarousel({
+  heading,
+  items,
+  labels,
+}: {
+  heading: string;
+  items: Item[];
+  labels: { previous: string; next: string };
+}) {
   const section = useRef<HTMLElement>(null);
   const stage = useRef<HTMLDivElement>(null);
   const thumbs = useRef<HTMLDivElement>(null);
@@ -181,29 +190,49 @@ export default function ProjectCarousel({ heading, items }: { heading: string; i
     >
       <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-10 gap-y-5 px-6">
         <h1 className="font-display text-4xl font-bold text-white md:text-5xl">{heading}</h1>
-        <div ref={thumbs} className="flex gap-2.5 max-md:hidden">
-          {items.map((item, i) => (
-            <button
-              key={item.slug}
-              type="button"
-              aria-label={item.title}
-              aria-current={i === at}
-              title={item.title}
-              onClick={() => pick(i)}
-              className={`cursor-pointer py-2 transition-opacity ${i === at ? "" : "opacity-70 hover:opacity-100"}`}
-            >
-              <Image
-                src={item.image}
-                alt=""
-                width={96}
-                height={54}
-                className="aspect-video w-16 rounded-[3px] object-cover object-top"
-              />
-              <span
-                className={`mt-1.5 block h-0.5 ${i === at ? "bg-primary" : "bg-transparent"}`}
-              />
-            </button>
-          ))}
+        <div className="-mr-2.5 flex items-center gap-2 max-md:hidden">
+          <button
+            type="button"
+            onClick={() => move(-1)}
+            aria-label={labels.previous}
+            title={labels.previous}
+            className="flex h-11 w-11 cursor-pointer items-center justify-center text-neutral-400 transition-colors hover:text-white"
+          >
+            <ArrowLeft aria-hidden size={24} />
+          </button>
+          <div ref={thumbs} className="flex gap-2.5">
+            {items.map((item, i) => (
+              <button
+                key={item.slug}
+                type="button"
+                aria-label={item.title}
+                aria-current={i === at}
+                title={item.title}
+                onClick={() => pick(i)}
+                className={`cursor-pointer py-2 transition-opacity ${i === at ? "" : "opacity-70 hover:opacity-100"}`}
+              >
+                <Image
+                  src={item.image}
+                  alt=""
+                  width={96}
+                  height={54}
+                  className="aspect-video w-16 rounded-[3px] object-cover object-top"
+                />
+                <span
+                  className={`mt-1.5 block h-0.5 ${i === at ? "bg-primary" : "bg-transparent"}`}
+                />
+              </button>
+            ))}
+          </div>
+          <button
+            type="button"
+            onClick={() => move(1)}
+            aria-label={labels.next}
+            title={labels.next}
+            className="flex h-11 w-11 cursor-pointer items-center justify-center text-neutral-400 transition-colors hover:text-white"
+          >
+            <ArrowRight aria-hidden size={24} />
+          </button>
         </div>
       </div>
 
@@ -245,8 +274,9 @@ export default function ProjectCarousel({ heading, items }: { heading: string; i
         <button
           type="button"
           onClick={() => move(-1)}
-          className="min-h-11 cursor-pointer text-left"
+          className="flex min-h-11 cursor-pointer items-center gap-2 text-left"
         >
+          <ArrowLeft aria-hidden size={18} className="shrink-0" />
           {items[(at - 1 + count) % count].title}
         </button>
         <span className="text-white">
@@ -255,9 +285,10 @@ export default function ProjectCarousel({ heading, items }: { heading: string; i
         <button
           type="button"
           onClick={() => move(1)}
-          className="min-h-11 cursor-pointer text-right"
+          className="flex min-h-11 cursor-pointer items-center justify-end gap-2 text-right"
         >
           {items[(at + 1) % count].title}
+          <ArrowRight aria-hidden size={18} className="shrink-0" />
         </button>
       </div>
 
